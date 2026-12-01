@@ -1,5 +1,133 @@
 [
   {
+    "id": "aabcf1843a8d95c25b5d103284b0556e",
+    "titulo": "Stellantis enfrenta pressão para manter produção na Europa",
+    "link": "https://automotivebusiness.com.br/negocios/stellantis-enfrenta-pressao-para-manter-producao-na-europa",
+    "fonte": "Automotive Business",
+    "montadora": "MAN",
+    "temas": [
+      "Geral"
+    ],
+    "destaque": "normal",
+    "data_coleta": "2026-12-01T04:04:24.264558"
+  },
+  {
+    "id": "dd763423450639341d3489615ecabd7f",
+    "titulo": "indústriaStellantis enfrenta pressão para manter produção na Europa30/11/2026",
+    "link": "https://automotivebusiness.com.br/noticias/stellantis-enfrenta-pressao-para-manter-producao-na-europa",
+    "fonte": "Automotive Business",
+    "montadora": "MAN",
+    "temas": [
+      "Tecnologia"
+    ],
+    "destaque": "normal",
+    "data_coleta": "2026-12-01T04:04:24.264578"
+  },
+  {
+    "id": "34b37ab0d6130b0c124ae773ecd63082",
+    "titulo": "pós-vendaVW aposta em nova marca de autopeças para ampliar atuação no mercado de reposição30/11/2026",
+    "link": "https://automotivebusiness.com.br/noticias/vw-aposta-em-nova-marca-de-autopecas-para-ampliar-atuacao-no-mercado-de-reposicao",
+    "fonte": "Automotive Business",
+    "montadora": "Geral",
+    "temas": [
+      "Vendas",
+      "Tecnologia"
+    ],
+    "destaque": "vendas",
+    "data_coleta": "2026-12-01T04:04:24.264580"
+  },
+  {
+    "id": "8ac0e79f484b5dc19c862b2bb9b0bb23",
+    "titulo": "indústriaStellantis enfrenta pressão para manter produção na Europa30 nov 2026",
+    "link": "https://automotivebusiness.com.br/noticias/stellantis-enfrenta-pressao-para-manter-producao-na-europa",
+    "fonte": "Automotive Business",
+    "montadora": "MAN",
+    "temas": [
+      "Tecnologia"
+    ],
+    "destaque": "normal",
+    "data_coleta": "2026-12-01T04:04:24.264586"
+  },
+  {
+    "id": "6ca57031bae1a2b218175b819afc0676",
+    "titulo": "pós-vendaVW aposta em nova marca de autopeças para ampliar atuação no mercado de re...30 nov 2026",
+    "link": "https://automotivebusiness.com.br/noticias/vw-aposta-em-nova-marca-de-autopecas-para-ampliar-atuacao-no-mercado-de-reposicao",
+    "fonte": "Automotive Business",
+    "montadora": "Geral",
+    "temas": [
+      "Vendas",
+      "Tecnologia"
+    ],
+    "destaque": "vendas",
+    "data_coleta": "2026-12-01T04:04:24.264590"
+  },
+  {
+    "id": "7f764748bf2295e7ae6a18bc1740b145",
+    "titulo": "Selo Maior Valor de Revenda premia os seis campeões gerais",
+    "link": "https://www.autodata.com.br/noticias/2026/11/30/selo-maior-valor-de-revenda-premia-os-seis-campeoes-gerais/141635/",
+    "fonte": "AutoData",
+    "montadora": "Geral",
+    "temas": [
+      "Vendas",
+      "Tecnologia"
+    ],
+    "destaque": "vendas",
+    "data_coleta": "2026-12-01T04:04:26.829266"
+  },
+  {
+    "id": "630bf49864eb7589a1fbd90b442ca150",
+    "titulo": "Scania Super 11 litros conquista o prêmio Caminhão do Ano da América Latina (ToYLA) 2027",
+    "link": "https://frotanews.com.br/truck-of-the-year-latin-america-toyla-2027/",
+    "fonte": "Frota News",
+    "montadora": "Scania",
+    "temas": [
+      "Tecnologia"
+    ],
+    "destaque": "normal",
+    "data_coleta": "2026-12-01T04:04:28.249209"
+  },
+  {
+    "id": "2c9b56f2a23286305492cc58ee2d9483",
+    "titulo": "40 SUVs mais vendidos em novembro de 2026 – até o dia 22 - Webmotors",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOcklQTnRkczdPNkwzYWVZVVh3NXUzbktDSHU5WE5Ja2d5dUg0MDAzcS1BcHRiNnNQZXJyN3RmNHZlR2RjWnNKM2tJUHl3cE9WSGRkZUpGQTRhZE9YbnZxby1kVEwxN0ZUN2M4Sk5XS3I3aDJqelNmN0VseHN0RmU5MnRCNDJNUFVaOEFKYTloMjBJUTM4?oc=5",
+    "fonte": "Google News",
+    "montadora": "Geral",
+    "temas": [
+      "Vendas",
+      "Tecnologia"
+    ],
+    "destaque": "vendas",
+    "data_coleta": "2026-11-23T13:23:43+00:00"
+  },
+  {
+    "id": "73f6a78b994d05051e3d4d04ff5889b1",
+    "titulo": "Eletrificação da economia avança, e matriz renovável abre oportunidades para o Brasil - Folha PE",
+    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQM0EzNUppWHkzblFCMXlVc2VnQWRqZTA3SDJjRXVwT1lmS1JaeUMtREtta3pVUXR4SFNCeENmbkFyVE9wNkdzY2hYMnF2WHNkVXNYMmF6VVVHVjNLRTlHaC1FSjNKcmdkcW9idHBMOFlnVjRla1Vqd09wXzRPOVB3RXZaXzlfTDhwcDVJM3ZlV011X0ZJUDd0Zk1obWFNbFRlX2fSAaYBQVVfeXFMUFB6ME5MN2dMd2dybjd6LVVzcWM3WFdZYnJrLXE4ZGFLQndON3A0VHNCVlJXQU1jSWVvZmtnY3pIbzhBem16Ykpub2hyR2ZiNXU1UUZGMk00Z3phZE1ITDRXYy03d05TSVE5OUY3bVF2Y0RUVUdjMUIxQ2VGSGxtcVpjRTdXOVFrOTdoM3pwWGIwLXN2YjNseEZQbEZRaWVneWN4Yzdwdw?oc=5",
+    "fonte": "Google News",
+    "montadora": "Geral",
+    "temas": [
+      "Vendas",
+      "Elétricos",
+      "Tecnologia"
+    ],
+    "destaque": "ambos",
+    "data_coleta": "2026-11-30T12:07:00+00:00"
+  },
+  {
+    "id": "ee532915bdeb00e916a416e74c7f4cc2",
+    "titulo": "Mesmo sem meta na COP31, eletrificação da economia avança, e matriz renovável abre oportunidades para o Brasil - O GLOBO",
+    "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQcTd5NXpXN1FiY0JhdUtUc2RGX2dxWllPdC00dE9kUHhrYS13MFpEZElObExvT3ptM1F3UHZVZl9weGUtQVZKVmRMaWlSbDJsMENraEhuQXpucWVkdjR2UGl3Mms2UjVmdGZJcDVaeURIc1lCbzIycnVUb0lERk56Z2l2dkVySFFoYXhwdERaUHpFLWd3alNYdGRHZnZicEYzYzQ0R1BrRFdIbEJ5MHE3eDVfMndzbERrdlhteGhyRklzR0VtaEgyZ3R3UzZ5UXQ3RjFTNm9qbENLeFhwZlBKMktXLVZ6Q2RVd3BxTmpQblpoeHhqYkJLUDNNMNIBigJBVV95cUxOa2RkVHNLYVZ6VW4wTkVCWDdydWtXZXVHOXV6NjFvR1JqRnc2aVVvV3AwcE9mSWUyelJYSWZIaEJCbko1RkVDTUFUWGk2NC14dkZHUld5VVJ1RHdOQW9kbFByeFk3YWZFUzQ3VlljRXBicEJkWU9janoxWUxycmRtMVBGQ3lORGY1MGFtb3JVa281RUNIV2NVaThjaHBfdEF0N1lLa1A3REpJU3dnTFJDY1Z6OURXMExxYWhaSU91WWs2X2VGMW1reFFfa3lscVJSUlJNbkEydE92RVNwYTdUQk9aRUhUWHMya1MzVmd6TElFV2UxU0JxZnF3TDd3d21BVXBjMF9oQklndw?oc=5",
+    "fonte": "Google News",
+    "montadora": "Geral",
+    "temas": [
+      "Vendas",
+      "Elétricos",
+      "Tecnologia"
+    ],
+    "destaque": "ambos",
+    "data_coleta": "2026-11-30T12:00:00+00:00"
+  },
+  {
     "id": "8304b55879d81649d2baf589d1da263e",
     "titulo": "Scania leva eixo de ônibus para a fábrica e oferece opção de rebaixamento em caminhões",
     "link": "https://www.autodata.com.br/mobility/2026/11/30/scania-leva-eixo-de-onibus-para-a-fabrica-e-oferece-opcao-de-rebaixamento-em-caminhoes/141525/",

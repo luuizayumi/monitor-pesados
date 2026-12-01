@@ -1,5 +1,140 @@
 [
   {
+    "id": "e6339fb32f03345a6ab70a2b87220b51",
+    "titulo": "Altos custos e chineses encerram produção da Ford na Alemanha",
+    "link": "https://automotivebusiness.com.br/industria/altos-custos-e-chineses-encerram-producao-da-ford-na-alemanha",
+    "fonte": "Automotive Business",
+    "montadora": "MAN",
+    "temas": [
+      "Geral"
+    ],
+    "destaque": "normal",
+    "data_coleta": "2026-12-01T22:58:31.878634"
+  },
+  {
+    "id": "2befb7cf098675b28893d88dea0e1b9b",
+    "titulo": "Giorgio Zino assume vendas da Iveco Bus na América Latina",
+    "link": "https://automotivebusiness.com.br/carreira/giorgio-zino-assume-vendas-da-iveco-bus-na-america-latina",
+    "fonte": "Automotive Business",
+    "montadora": "Iveco",
+    "temas": [
+      "Vendas"
+    ],
+    "destaque": "vendas",
+    "data_coleta": "2026-12-01T22:58:31.878647"
+  },
+  {
+    "id": "0cdf2854fb0f9b9b6c012876c26370cc",
+    "titulo": "manufaturaAltos custos e chineses encerram produção da Ford na Alemanha",
+    "link": "https://automotivebusiness.com.br/noticias/altos-custos-e-chineses-encerram-producao-da-ford-na-alemanha",
+    "fonte": "Automotive Business",
+    "montadora": "MAN",
+    "temas": [
+      "Geral"
+    ],
+    "destaque": "normal",
+    "data_coleta": "2026-12-01T22:58:31.878654"
+  },
+  {
+    "id": "02001a8ba47f25efe34917270941f23f",
+    "titulo": "vendasGWM amplia linha Ora 5 com versão de R$ 149.99001/12/2026",
+    "link": "https://automotivebusiness.com.br/noticias/gwm-ora-5-ganha-versao-eletrica-de-entrada-por-149-990",
+    "fonte": "Automotive Business",
+    "montadora": "Geral",
+    "temas": [
+      "Vendas",
+      "Tecnologia"
+    ],
+    "destaque": "vendas",
+    "data_coleta": "2026-12-01T22:58:31.878663"
+  },
+  {
+    "id": "ee14031e41bc8dc69e3587a1915843dd",
+    "titulo": "vendasGWM amplia linha Ora 5 com versão de R$ 149.99001 dez 2026",
+    "link": "https://automotivebusiness.com.br/noticias/gwm-ora-5-ganha-versao-eletrica-de-entrada-por-149-990",
+    "fonte": "Automotive Business",
+    "montadora": "Geral",
+    "temas": [
+      "Vendas",
+      "Tecnologia"
+    ],
+    "destaque": "vendas",
+    "data_coleta": "2026-12-01T22:58:31.878666"
+  },
+  {
+    "id": "49a3b443799f89913b475d5191da7d07",
+    "titulo": "liderançasGiorgio Zino assume vendas da Iveco Bus na América Latina01 dez 2026",
+    "link": "https://automotivebusiness.com.br/noticias/giorgio-zino-assume-vendas-da-iveco-bus-na-america-latina",
+    "fonte": "Automotive Business",
+    "montadora": "Iveco",
+    "temas": [
+      "Vendas"
+    ],
+    "destaque": "vendas",
+    "data_coleta": "2026-12-01T22:58:31.878669"
+  },
+  {
+    "id": "4e05fdd1d601b88b9016d0aee7c9c838",
+    "titulo": "Ford encerrará produção de veículos em fábrica centenária na Alemanha",
+    "link": "https://www.autodata.com.br/noticias/2026/12/01/ford-encerrara-producao-de-veiculos-em-fabrica-centenaria-na-alemanha/141706/",
+    "fonte": "AutoData",
+    "montadora": "MAN",
+    "temas": [
+      "Tecnologia"
+    ],
+    "destaque": "normal",
+    "data_coleta": "2026-12-01T22:58:34.108231"
+  },
+  {
+    "id": "8cc97ff295df51da1f551c0b5fa0aab0",
+    "titulo": "Vendas de veículos leves crescem 16% em novembro e mantêm forte alta",
+    "link": "https://www.autodata.com.br/noticias/2026/12/01/vendas-de-veiculos-leves-crescem-16-em-novembro-e-mantem-forte-alta/141686/",
+    "fonte": "AutoData",
+    "montadora": "MAN",
+    "temas": [
+      "Vendas"
+    ],
+    "destaque": "vendas",
+    "data_coleta": "2026-12-01T22:58:34.108243"
+  },
+  {
+    "id": "06ac4a474a0a5bc7df7efebb4c346b6e",
+    "titulo": "Vendas de veículos recuam 12% na Argentina até novembro",
+    "link": "https://www.autodata.com.br/noticias/2026/12/01/vendas-de-veiculos-recuam-12-na-argentina-ate-novembro/141710/",
+    "fonte": "AutoData",
+    "montadora": "Geral",
+    "temas": [
+      "Vendas"
+    ],
+    "destaque": "vendas",
+    "data_coleta": "2026-12-01T22:58:34.108246"
+  },
+  {
+    "id": "5967b135e71907d44b86a02fbdb051c1",
+    "titulo": "Por que alguns caminhões e ônibus quebram mesmo com a manutenção em dia?",
+    "link": "https://frotanews.com.br/caminhoes-quebram-mesmo-com-a-manutencao/",
+    "fonte": "Frota News",
+    "montadora": "MAN",
+    "temas": [
+      "Tecnologia"
+    ],
+    "destaque": "normal",
+    "data_coleta": "2026-12-01T22:58:35.478180"
+  },
+  {
+    "id": "f2ba87ffed449b2341819fd88e7437ca",
+    "titulo": "Carro da Volkswagen desbanca Fiat Argo no ranking dos mais vendidos de 2026 - Terra",
+    "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPRDBwNGpsMWl1a1J1SWRHaEhLSkttRkp6SVQxV0dpLUE0VEU1VEFwWHo0Sl9TSGlnTTZMZzlNMi1YeHhrWjhXN2ZaM1lKd0F4LURVS0tDTURLWEFZU2hRS096STZkaGxiS0Nka2NzTUk2ZXhKTm0zcnVtZFliTjF5MUNDcHZFYThQeUw1aGFRMjNlVW9zdHJSNlhHZ3ozaU8weXdXU3JzdlhJUXMyZmM5VjNsYjFfU0RaUEo4a1RZdncxT0lVSFh3U1oyRmxpZ3NuY28zRzlqTWN4SWllRlRqRmhxMzF1QVk2TjFFRl9DcUFtNW9lNFVz?oc=5",
+    "fonte": "Google News",
+    "montadora": "Volkswagen",
+    "temas": [
+      "Vendas",
+      "Tecnologia"
+    ],
+    "destaque": "vendas",
+    "data_coleta": "2026-12-01T02:26:00+00:00"
+  },
+  {
     "id": "aabcf1843a8d95c25b5d103284b0556e",
     "titulo": "Stellantis enfrenta pressão para manter produção na Europa",
     "link": "https://automotivebusiness.com.br/negocios/stellantis-enfrenta-pressao-para-manter-producao-na-europa",

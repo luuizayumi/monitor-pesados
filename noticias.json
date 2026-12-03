@@ -1,5 +1,116 @@
 [
   {
+    "id": "ca7a07a4154d09f6d406b34de6018690",
+    "titulo": "Mercedes-AMG ONE ganha réplica com mais de 3 mil blocos",
+    "link": "https://www.autodata.com.br/mobility/2026/12/03/mercedes-amg-one-ganha-replica-com-mais-de-3-mil-blocos/141954/",
+    "fonte": "AutoData",
+    "montadora": "Mercedes-Benz",
+    "temas": [
+      "Vendas"
+    ],
+    "destaque": "vendas",
+    "data_coleta": "2026-12-03T19:50:16.819046"
+  },
+  {
+    "id": "9db5d16a64a40c2c5802f5b8ad29728d",
+    "titulo": "Fabiano Todeschini é o novo chefe de desenvolvimento de rede da Volvo Caminhões",
+    "link": "https://www.autodata.com.br/noticias/2026/12/03/fabiano-todeschini-e-o-novo-chefe-de-desenvolvimento-de-rede-da-volvo-caminhoes/141964/",
+    "fonte": "AutoData",
+    "montadora": "Volvo",
+    "temas": [
+      "Lançamentos",
+      "Tecnologia"
+    ],
+    "destaque": "normal",
+    "data_coleta": "2026-12-03T19:50:16.819075"
+  },
+  {
+    "id": "b731e1ababab21c3ca309e7c6312615f",
+    "titulo": "Scania NEXT ERA é eleito Caminhão do Ano da China 2027",
+    "link": "https://frotanews.com.br/scania-next-era-caminhao-do-ano-china-2027/",
+    "fonte": "Frota News",
+    "montadora": "Scania",
+    "temas": [
+      "Tecnologia"
+    ],
+    "destaque": "normal",
+    "data_coleta": "2026-12-03T19:50:18.312630"
+  },
+  {
+    "id": "82cf2f1d2f03c322cd8b49e91be14d19",
+    "titulo": "SEG Automotive é 2º lugar no TBP Social 2026 com Semana das Profissões",
+    "link": "https://www.balcaoautomotivo.com/2026/12/03/seg-automotive-e-2o-lugar-no-tbp-social-2026-com-semana-das-profissoes/",
+    "fonte": "Balcão Automotivo",
+    "montadora": "MAN",
+    "temas": [
+      "Tecnologia"
+    ],
+    "destaque": "normal",
+    "data_coleta": "2026-12-03T19:50:25.242691"
+  },
+  {
+    "id": "c473d1c31152301317974d4dc8a8c99f",
+    "titulo": "Dunlop apresenta solução de IA para transformar gestão de frotas",
+    "link": "https://www.balcaoautomotivo.com/2026/12/03/dunlop-apresenta-solucao-de-ia-para-transformar-gestao-de-frotas/",
+    "fonte": "Balcão Automotivo",
+    "montadora": "Geral",
+    "temas": [
+      "Tecnologia"
+    ],
+    "destaque": "normal",
+    "data_coleta": "2026-12-03T19:50:25.242706"
+  },
+  {
+    "id": "4ff81e17af468016db549a86eb4591d1",
+    "titulo": "Caminhões chineses Sinotruk vão começar a ser vendidos no Reino Unido e Irlanda em 2027 - Blog do Caminhoneiro",
+    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPTUs3ZkMyVlNRQ3h5RWJ1djZDTGh5b083VzZmVm83OVhSdVlaSXIxQVhlZnVOMWhxZF9uYXhKNFFQbkkxbFJhQkpiN2FxQmxkM2UxYmdJMDNfN1FZVW1USlpIcDRTWGFVN2wxb0RsdFUwLXBBalVTVHpTOVpFRTRSRmF6Xy14VU03Nm5YTW0zX293RHRoVnc3WjVZNkdmMjRCYkg4dUJBZ05KZTZqWGJTU05jQWhLaDc1N0NSX1BEU2hHd3Rnanc?oc=5",
+    "fonte": "Google News",
+    "montadora": "Geral",
+    "temas": [
+      "Vendas"
+    ],
+    "destaque": "vendas",
+    "data_coleta": "2026-12-02T13:34:54+00:00"
+  },
+  {
+    "id": "0d3d6f32038cf641b802ab78cb596bf2",
+    "titulo": "Carros mais vendidos: ranking tem HB20 surpreendente e espera por descontos - UOL",
+    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQUE9aUzJnNGJDSV9IaU5mUHZTR3NGMGczNUNNYmdjZzZCSEtZRXlyWks1RG9Da0NiRXJCX0hXWGZXaE55WUZabGNOV1phb0ZndDBnVDNTSjRHMi11M0FWSTNMNWhJSDdyTDNaVHlaWEVkWlRTOGxMeVR2UVRUVUp0bFc2d0hsZ3dvbzlWRXRJTk11TkIxVmVBUnBseEJBUHBTdVpyaUd3bndqa1lGN0huZXRwZERjZ2k4N2FXZl9melZDRExWYWNieUktTS16dWhH?oc=5",
+    "fonte": "Google News",
+    "montadora": "Geral",
+    "temas": [
+      "Vendas"
+    ],
+    "destaque": "vendas",
+    "data_coleta": "2026-11-04T08:00:00+00:00"
+  },
+  {
+    "id": "f1e6d803f98d4f8141d6d2850be6bd0e",
+    "titulo": "Como uma oficina familiar se tornou fornecedora de peças para frotas de ônibus e caminhões - Autoesporte",
+    "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxORTFLWS1WYXlCTEJRcmQ5dmhIS0hLYU1LUWRQRVNrVTF5WTZXUkRuWF9PRXdLUXZXY3FvNlVQYlUtMXhfNWxROWotMF9zQU45ZVdRUWViMW1ESXlOVDZsd20yenVNaUpMNEZxVXl0azZMMFZ1NXJXUF9iVzl5Sm9RSnpZRkY4SU5ubFlUYjZRM3FWUDdPbGxGZG9YLXloSHRjMDFZQk5iLUZ4Xy10ZngydU1tYWVFMl9ZV0pJUjY5bml2RGotWEQzRU1Fczh2aS1HZTlTLTBqRlBGYnNOS2ZEdFlZanhBV29JLWJzTmttdWhhNmxzQzN3NHhja2twb2JZNVHSAZACQVVfeXFMUFhXRXRCeEprM2RCcmhlZXNCZkFiTGdTYzFQTFYtMk1Icm1MOTBSaFlxN0ZpbGdKcDNUWFRpeUFCYjA4cS1SVWJ3aW40emJhQVZHUFpSanVlVzdFS1VmNVBEYlpjUW1HemZtMGlsR2FVRm83QTVjQlVEMnc1dWFLa0VwWnlYT2N2Zlk4NFhrUTRiSzQ1UE1Db0VjYk1WV0tMa3RLaGFrNGdLZGVfcHdkc09mRUtNQWtiNnV2bFR6QmtOMzhWVHVGNzNoSnNRa0dmMnVpbmRDeUhtb0hSOGJUUGtuXzhKUXFqc3BZYmlsLXk4bWN6TWFURU8yUHpVZXFwVDlZaWk0MFNRYlMxb290WjE?oc=5",
+    "fonte": "Google News",
+    "montadora": "Geral",
+    "temas": [
+      "Vendas",
+      "Tecnologia"
+    ],
+    "destaque": "vendas",
+    "data_coleta": "2026-11-23T08:00:00+00:00"
+  },
+  {
+    "id": "0b903dec4447d5b289cb8ec2f43aaf11",
+    "titulo": "Os 50 carros e comerciais leves mais vendidos em outubro de 2026 - CAR.BLOG.BR",
+    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNYmpEOEcwQVBzT0IxRmoyOEx4RW5QY1dQRUpYc0ZSemZBckJyN3pESlU0WXNDb1ZPV05fV3luVTg0S3RzZzk1dkFrblJOdmZMdWRyOWVUWGtvOEVfUVU5S2dPRl9Wc2dOenB3dG9kaTNzQWg0T3RtVWF0WVJpUnEwbzRKM2ZyUzh2?oc=5",
+    "fonte": "Google News",
+    "montadora": "Geral",
+    "temas": [
+      "Vendas",
+      "Tecnologia"
+    ],
+    "destaque": "vendas",
+    "data_coleta": "2026-11-04T08:00:00+00:00"
+  },
+  {
     "id": "6cda1bd18a425a666feb8adcdb92166c",
     "titulo": "Ever Express prepara rota para estreia do primeiro eActros 600 ProCabin vendido no Brasil",
     "link": "https://www.autodata.com.br/mobility/2026/12/02/ever-express-prepara-rota-para-estreia-do-primeiro-eactros-600-procabin-vendido-no-brasil/141742/",

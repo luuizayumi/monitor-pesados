@@ -1,5 +1,106 @@
 [
   {
+    "id": "40f73a5378ff2b0aba2eb625eb54261d",
+    "titulo": "Fiat Argo X entra em pré-venda com preço promocional",
+    "link": "https://www.autodata.com.br/noticias/2026/12/08/fiat-argo-x-entra-em-pre-venda-com-preco-promocional/142333/",
+    "fonte": "AutoData",
+    "montadora": "Geral",
+    "temas": [
+      "Vendas",
+      "Tecnologia"
+    ],
+    "destaque": "vendas",
+    "data_coleta": "2026-12-08T22:00:58.712591"
+  },
+  {
+    "id": "5f3b9628891f856da099e877c6c45b82",
+    "titulo": "América Latina e China elegem um Scania como o Caminhão de 2027",
+    "link": "https://www.autodata.com.br/mobility/2026/12/08/america-latina-e-china-elegem-um-scania-como-o-caminhao-de-2027/142132/",
+    "fonte": "AutoData",
+    "montadora": "Scania",
+    "temas": [
+      "Tecnologia"
+    ],
+    "destaque": "normal",
+    "data_coleta": "2026-12-08T22:00:58.712609"
+  },
+  {
+    "id": "a36121083eec960902fe1d374e2774e3",
+    "titulo": "Venda de veículos usados cresce na média diária e deverá ser recorde em 2026",
+    "link": "https://www.autodata.com.br/noticias/2026/12/08/venda-de-veiculos-usados-cresce-na-media-diaria-e-devera-ser-recorde-em-2026/142354/",
+    "fonte": "AutoData",
+    "montadora": "Geral",
+    "temas": [
+      "Vendas",
+      "Tecnologia"
+    ],
+    "destaque": "vendas",
+    "data_coleta": "2026-12-08T22:00:58.712624"
+  },
+  {
+    "id": "090fd9c53fcef3a86bb1bce531b86a28",
+    "titulo": "Caminhão está gastando mais diesel? Combustível de má qualidade pode ser a causa",
+    "link": "https://www.estadao.com.br/jornal-do-carro/estradao/caminhao-esta-gastando-mais-diesel-combustivel-de-ma-qualidade-pode-ser-a-causa/",
+    "fonte": "Estradão",
+    "montadora": "Geral",
+    "temas": [
+      "Geral"
+    ],
+    "destaque": "normal",
+    "data_coleta": "2026-12-08T22:01:01.953429"
+  },
+  {
+    "id": "3635fa30d050d1b9c53528e8f3f37523",
+    "titulo": "2.BMW F 450 GS será feita em Manaus e chega em 2027; veja o que muda na versão brasileira",
+    "link": "https://www.estadao.com.br/jornal-do-carro/motos/bmw-f-450-gs-sera-feita-em-manaus-e-chega-em-2027-veja-o-que-muda-na-versao-brasileira/",
+    "fonte": "Estradão",
+    "montadora": "MAN",
+    "temas": [
+      "Geral"
+    ],
+    "destaque": "normal",
+    "data_coleta": "2026-12-08T22:01:01.953442"
+  },
+  {
+    "id": "e3fc19e28af31103f980581d86c5dbda",
+    "titulo": "5.Caminhoneiro ganha Scania V8 de mais de R$ 1 milhão dos patrões após 14 anos de trabalho",
+    "link": "https://www.estadao.com.br/jornal-do-carro/estradao/caminhoneiro-ganha-scania-v8-de-mais-de-r-1-milhao-dos-patroes-apos-14-anos-de-trabalho/",
+    "fonte": "Estradão",
+    "montadora": "Scania",
+    "temas": [
+      "Vendas",
+      "Tecnologia"
+    ],
+    "destaque": "vendas",
+    "data_coleta": "2026-12-08T22:01:01.953444"
+  },
+  {
+    "id": "82585f08252ae540028635b11c4a9d64",
+    "titulo": "BYD celebra 400 mil carros vendidos com Dolphin Mini de presente e dupla vitória no Carro do Ano - BYD",
+    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQOXR0cGxxcmRXcl9ScFpKOG9SeGpCa0Q5UXhodENGM2Z4MThSa1hseExleTV5ZXFYajZxS1hmTlF2ajAzMEhpYzNraC10N1N4LUtGanNXSmIyOXhoSXhLZTgzWDNzdlhpQ2l0LUxXb21PM3NzbERyZzZtWFpxd1NMTnlONHNlNGoyeWw2NElGZjFuVDBrbG5SMnI2X0U4b21Fc2JyTjdrSG5hb3FKU0ZucUVRSG4zWjgxUFpv?oc=5",
+    "fonte": "Google News",
+    "montadora": "Geral",
+    "temas": [
+      "Vendas",
+      "Tecnologia"
+    ],
+    "destaque": "vendas",
+    "data_coleta": "2026-11-27T08:00:00+00:00"
+  },
+  {
+    "id": "91fba6f72994914a82cb3ede17b60a93",
+    "titulo": "Volkswagen Caminhões e Ônibus, VW Tempest, Argentina, Veículos Comerciais, Utilitários, Pós-venda - Mecânica Online",
+    "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPYmlod2FTeG5qdXZfUGo4NHdiRmlKWlBrVERFX0ZkdnlLdmN0UDJ6TnY5UlpSeHhSQ2xweEdYcno2RlN0VjF1UlEyUFNSOHlqTDIyMGMxSlNCY2VKaVBYbmI1TlQ1aGltU19teEozdVVCeGp4dWlyUEx4d21kdjBCc3ozTVdaWnZhdEpjSE8xaUExSXBvQTJDdHY2blZNcTU2QWFLQmpYUkpWVENOQVdaTks3RTgtR195cjdleDdDSi1nZ1hhVmh6WW12cEV1bF9HeG15dzlJSENpTk5hTFhaUXVfRkU3cjBTNW9yRlBKa0pRUHBvZjRfc1pJaE9zZ1daV1NBZHBJcGhLSjBUWE1jYUFhOA?oc=5",
+    "fonte": "Google News",
+    "montadora": "Volkswagen",
+    "temas": [
+      "Vendas",
+      "Tecnologia"
+    ],
+    "destaque": "vendas",
+    "data_coleta": "2026-12-07T13:35:20+00:00"
+  },
+  {
     "id": "3cfc240a099a9ffcee5dbdc7dd5647d9",
     "titulo": "Carros elétricos e híbridos já representam 25% das vendas no Brasil, aponta Fenabrave - Vrum",
     "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPT2tLQ1ZkLTJFQm9sbnhndlFCYnh0TGo5d2RKbjZsYlNaMm55ckdWN01rV1RKWkRWenJjbXMwa184SDVGcFQ4cC1yVmFFenV6Tkh1Sm9lLXVJVC1jeHZuY3doLXEzNFJ2OURlVkZqY0tkNXNxLTNtUDRoVjF2RUpwNUJ2aUhQSWhQZVBDTGRNQzAwSWZPRi1aTVNRNk1yclB1VnZ5dXRSOTlMM25WQlpjYmpHY2hmSkdDelMzZG5oWHpjaHotVmVqMWZ1RFNRM0Nnc3RGQlpn?oc=5",

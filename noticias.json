@@ -1,5 +1,175 @@
 [
   {
+    "id": "c158af02d385e447799dcd0e4de5f206",
+    "titulo": "Volvo vendeu 80 caminhões FH movidos a biodiesel",
+    "link": "https://automotivebusiness.com.br/negocios/volvo-vendeu-80-caminhoes-fh-movidos-a-biodiesel",
+    "fonte": "Automotive Business",
+    "montadora": "Volvo",
+    "temas": [
+      "Geral"
+    ],
+    "destaque": "normal",
+    "data_coleta": "2026-12-09T22:16:55.357082"
+  },
+  {
+    "id": "0fbfcf12a0eb0e505233d6561a032bbb",
+    "titulo": "Mercedes-Benz exportou 400 mil motores produzidos no Brasil",
+    "link": "https://automotivebusiness.com.br/industria/mercedes-benz-exportou-400-mil-motores-produzidos-no-brasil",
+    "fonte": "Automotive Business",
+    "montadora": "Mercedes-Benz",
+    "temas": [
+      "Vendas"
+    ],
+    "destaque": "vendas",
+    "data_coleta": "2026-12-09T22:16:55.357095"
+  },
+  {
+    "id": "ebcb161ef9b8e190e57fbdc28d474cf5",
+    "titulo": "caminhõesVolvo vendeu 80 caminhões FH movidos a biodiesel09/12/2026",
+    "link": "https://automotivebusiness.com.br/noticias/volvo-vendeu-80-caminhoes-fh-movidos-a-biodiesel",
+    "fonte": "Automotive Business",
+    "montadora": "Volvo",
+    "temas": [
+      "Geral"
+    ],
+    "destaque": "normal",
+    "data_coleta": "2026-12-09T22:16:55.357101"
+  },
+  {
+    "id": "a0090db113573d4909c157dd8e179c4c",
+    "titulo": "exportaçãoMercedes-Benz exportou 400 mil motores produzidos no Brasil09/12/2026",
+    "link": "https://automotivebusiness.com.br/noticias/mercedes-benz-exportou-400-mil-motores-produzidos-no-brasil",
+    "fonte": "Automotive Business",
+    "montadora": "Mercedes-Benz",
+    "temas": [
+      "Vendas"
+    ],
+    "destaque": "vendas",
+    "data_coleta": "2026-12-09T22:16:55.357104"
+  },
+  {
+    "id": "7d118a90574ecc8b3524bd1b0f745c57",
+    "titulo": "caminhõesVolvo vendeu 80 caminhões FH movidos a biodiesel09 dez 2026",
+    "link": "https://automotivebusiness.com.br/noticias/volvo-vendeu-80-caminhoes-fh-movidos-a-biodiesel",
+    "fonte": "Automotive Business",
+    "montadora": "Volvo",
+    "temas": [
+      "Geral"
+    ],
+    "destaque": "normal",
+    "data_coleta": "2026-12-09T22:16:55.357112"
+  },
+  {
+    "id": "46d20bc9ca843c1c40a1f4a450a85850",
+    "titulo": "exportaçãoMercedes-Benz exportou 400 mil motores produzidos no Brasil09 dez 2026",
+    "link": "https://automotivebusiness.com.br/noticias/mercedes-benz-exportou-400-mil-motores-produzidos-no-brasil",
+    "fonte": "Automotive Business",
+    "montadora": "Mercedes-Benz",
+    "temas": [
+      "Vendas"
+    ],
+    "destaque": "vendas",
+    "data_coleta": "2026-12-09T22:16:55.357120"
+  },
+  {
+    "id": "f65ad84ebdc8f19cae03a78cd230b3dd",
+    "titulo": "JAC N 11.170 enfrenta VW Delivery, MB Accelo e Iveco Tector em disputa por carga útil, potência e preço",
+    "link": "https://www.autodata.com.br/mobility/2026/12/09/jac-n-11-170-enfrenta-vw-delivery-mb-accelo-e-iveco-tector-em-disputa-por-carga-util-potencia-e-preco/142227/",
+    "fonte": "AutoData",
+    "montadora": "Iveco",
+    "temas": [
+      "Tecnologia"
+    ],
+    "destaque": "normal",
+    "data_coleta": "2026-12-09T22:16:57.665908"
+  },
+  {
+    "id": "1327b6c668b1add700321d6341ca25f9",
+    "titulo": "Produção de chassi de ônibus reage em novembro, mas ainda acumula queda no ano",
+    "link": "https://www.autodata.com.br/noticias/2026/12/09/producao-de-chassi-de-onibus-reage-em-novembro-mas-ainda-acumula-queda-no-ano/142426/",
+    "fonte": "AutoData",
+    "montadora": "Geral",
+    "temas": [
+      "Geral"
+    ],
+    "destaque": "normal",
+    "data_coleta": "2026-12-09T22:16:57.665949"
+  },
+  {
+    "id": "218010b4202f89a35b81b43a25228446",
+    "titulo": "Volkswagen Caminhões e Ônibus: 45 anos oferecendo soluções.",
+    "link": "https://www.autodata.com.br/workstudio-autodata/2026/12/09/volkswagen-caminhoes-e-onibus-45-anos-oferecendo-solucoes/142448/",
+    "fonte": "AutoData",
+    "montadora": "Volkswagen",
+    "temas": [
+      "Geral"
+    ],
+    "destaque": "normal",
+    "data_coleta": "2026-12-09T22:16:57.665953"
+  },
+  {
+    "id": "dfd9c6548179bb1b4786a948a0a449e4",
+    "titulo": "Ford amplia Plano de Manutenção Premium Ford Protect para a Ranger",
+    "link": "https://frotanews.com.br/ford-amplia-plano-manutencao-premium-ranger-transit/",
+    "fonte": "Frota News",
+    "montadora": "MAN",
+    "temas": [
+      "Tecnologia"
+    ],
+    "destaque": "normal",
+    "data_coleta": "2026-12-09T22:16:58.979051"
+  },
+  {
+    "id": "023601da7623ebd5034078d980dffcee",
+    "titulo": "1.Funcionários da Mercedes vão trabalhar de graça para enfrentar marcas chinesas na Alemanha",
+    "link": "https://www.estadao.com.br/jornal-do-carro/marcas-e-estrategias/funcionarios-da-mercedes-vao-trabalhar-de-graca-para-enfrentar-marcas-chinesas-na-alemanha/",
+    "fonte": "Estradão",
+    "montadora": "Mercedes-Benz",
+    "temas": [
+      "Geral"
+    ],
+    "destaque": "normal",
+    "data_coleta": "2026-12-09T22:17:00.437385"
+  },
+  {
+    "id": "236053148a12efd32b1dae42e3c67369",
+    "titulo": "4.Parceira de Mercedes e BMW cria bateria capaz de carregar em menos de 40 segundos",
+    "link": "https://www.estadao.com.br/jornal-do-carro/produto-e-lancamentos/parceira-de-mercedes-e-bmw-cria-bateria-capaz-de-carregar-em-menos-de-40-segundos/",
+    "fonte": "Estradão",
+    "montadora": "Mercedes-Benz",
+    "temas": [
+      "Elétricos",
+      "Tecnologia"
+    ],
+    "destaque": "eletrico",
+    "data_coleta": "2026-12-09T22:17:00.437396"
+  },
+  {
+    "id": "a2c2794aadb07386f4f1bb570a5a1f8a",
+    "titulo": "Volkswagen e Mercedes-Benz dominam mais da metade do mercado de caminhões em 2026; veja o ranking - Agência Transporte Moderno",
+    "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPOWZ4dXUxSms2Ni1QelNCTHlZblBnZmVid3kwTDhMLXBUTjJ1S2d5Smh3VWJsekhvQm5qUTJHSk1CMEtLNExsQ3VBaTZ2bkxCNnJKUndSUWF1MjRIX0dQck12cG1YU0Q0dGpnZHE1b0phYlRVUmh6cWZRNDJ1a09UdVFadkpNTlA4TWh2YTExRGM5ZlZKZ3JPYlNwLVRYQV9neHJDVE8xcWlOTElTOThvX1ptZlZGUENsUy1JU2Qya0hpTEVTRWM0OXk2YndnZlJUZ2xhWjhWVzA?oc=5",
+    "fonte": "Google News",
+    "montadora": "Mercedes-Benz",
+    "temas": [
+      "Vendas",
+      "Tecnologia"
+    ],
+    "destaque": "vendas",
+    "data_coleta": "2026-12-04T14:42:16+00:00"
+  },
+  {
+    "id": "2e279590ee4730bb1a3c83225ec438be",
+    "titulo": "Vendas e produção de veículos sobem no Brasil; exportações caem 28,3% - Poder360",
+    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQWFZDcUl6NHZtVGRyZy13MENvdjRKY19CanZCOThfNk1JTHpnSFpEaW5Yc1lkQTV1S2l5UjhzVTMwMWNEZVBzOHZCQkt5TWdiZGNlNG5PTnJ1TlZSdFFja3VrOFc1c1dBbEwzczF0bkhfS0hJOTBQcFFjU1l5UUJzUkxoX0NWc294NWFVUlFMRXBSTXo1QVNrVUZwbzhLWkhnYUpwMVdZMGFwY3otQmRz?oc=5",
+    "fonte": "Google News",
+    "montadora": "Geral",
+    "temas": [
+      "Vendas"
+    ],
+    "destaque": "vendas",
+    "data_coleta": "2026-11-11T08:00:00+00:00"
+  },
+  {
     "id": "c7c2cf6e304afce794abc425c93b54e7",
     "titulo": "Venda de veículos novos no Brasil supera 5,2 milhões de unidades em 2026 e registra 2º melhor resultado desde 2011 - Pinga Fogo Notícias",
     "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQN1p4VnJJQTUwbXhYZGpnWjZ0M05mRy1jcndXemM0U01WYlhKWUljdEdqOFNZV0NaWFJ6Y2hNa1VKTThIUTJUTUszaVFRMG1JdTdCY2dGdzdSWm1YdGVOMzhOR3F3VERNMmFfblZabTRBQjFwNDMtNTk3VUs0QWFXYXdNZzdKR1JxYUFseHBfTmRuSXNnM2JwYnFCSUdfVW11azZFRjF3QWROX2R6VXFRWERmeFJ1b3EtMWgyY1BENGtqU2tUS0tFRnlOSFZweVhuRXdibU8tU05lMG4tSFlLZDFkOHU?oc=5",

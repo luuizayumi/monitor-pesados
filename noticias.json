@@ -1,5 +1,171 @@
 [
   {
+    "id": "dc600abe90e37eff64cf90734a292d47",
+    "titulo": "2.Parceira de Mercedes e BMW cria bateria capaz de carregar em menos de 40 segundos",
+    "link": "https://www.estadao.com.br/jornal-do-carro/produto-e-lancamentos/parceira-de-mercedes-e-bmw-cria-bateria-capaz-de-carregar-em-menos-de-40-segundos/",
+    "fonte": "Estradão",
+    "montadora": "Mercedes-Benz",
+    "temas": [
+      "Elétricos",
+      "Tecnologia"
+    ],
+    "destaque": "eletrico",
+    "data_coleta": "2026-12-10T10:40:26.120094"
+  },
+  {
+    "id": "d1897d39a553f588a08f4077826c83e9",
+    "titulo": "Vendas de caminhões, ônibus e comerciais leves caem, mas resultados não são ruins - Frota&amp;Cia",
+    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNNXpxV28xUEtpeG5rVU5vX095M24xbmQ1RnFzVkx0OWdTcTZySFp5MGtaVmo3XzRWaWo4RDlPSmVmVXVKU0hGZzFvWkZUcUNsMzEyb3RlSzF5ejJzb1FOUF9uOTY4UFNMZUdvd0ZYRkZkSUpzSFNwY0l5U3djcTBRUU9vdGpmTE5UNFlEU0ZLR01RVkY1b3p0NkZWSF92MVh3S3BMUEN2RQ?oc=5",
+    "fonte": "Google News",
+    "montadora": "Geral",
+    "temas": [
+      "Vendas",
+      "Tecnologia"
+    ],
+    "destaque": "vendas",
+    "data_coleta": "2026-12-09T13:50:40+00:00"
+  },
+  {
+    "id": "533587b08dc3b3dbdec9a71d12ac1d18",
+    "titulo": "Vendas de caminhões e ônibus pisam no freio em novembro - Portal ABC do ABC",
+    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9uOXoyWkJDS215OTlqM3ZhbkNfRDJrLWhOWFJpMXdBajZ0SlBaeXE2YnBhRHBicmlUakI3VmRJXzhSY3RjbmNvLW84Q2NYUlpsVGdPWUJuMHJzX3dCZ3ZKSU15Z0s5T2oyeHJHSkxrQ0xpUHB3LUZxQ1Awbw?oc=5",
+    "fonte": "Google News",
+    "montadora": "Geral",
+    "temas": [
+      "Vendas"
+    ],
+    "destaque": "vendas",
+    "data_coleta": "2026-12-09T17:24:32+00:00"
+  },
+  {
+    "id": "ae40524b286aab767e5f0b45116b1a16",
+    "titulo": "Produção de veículos sobe 4,8% em novembro, e vendas crescem 14,3%, diz Anfavea - A Crítica de Campo Grande",
+    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPaE5hWW1aa1Y2UGRZb2NINGZaMFJzUmV1b0Rjd3ZKTlJfcjliQjlfT1ZJLS11cUFVUWIzM0pkNnk4ZnJabTNRRHVnaWVjUHR0bE1iT3VVeEpPY2kzNnBxRFZDc0J2WVNrZ3VsTVAyWkwwVDNoQUhCdFloN1Q2Unc4QVRRT0VNcVdHcmNaZWwwQQ?oc=5",
+    "fonte": "Google News",
+    "montadora": "Geral",
+    "temas": [
+      "Vendas"
+    ],
+    "destaque": "vendas",
+    "data_coleta": "2026-12-09T15:08:00+00:00"
+  },
+  {
+    "id": "df31e58a8b8f26bea256c0eb9b2c2f1e",
+    "titulo": "Vendas de veículos novos sobem em novembro, diz Fenabrave - Terra",
+    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNTU9abDFMZURqUTFOaXhhZE5Pc3FJYVUwaGQ1a3VhM1hWV2FKZnp5UzlnUmlUMUZ3aDVQaGJGZ3JTX1VoT2V4c1U5X2dJeGM3Szkyd3Y3RDRGTFFoZ0Jpd0dsXzN0dllxY0RMM3JaV3d0T1hudUFhemh0SlZYd0V2el9xc0ZwSVFXUGt1Tk9yLXI1QTFIeEhwcGIxZFhRRXFxOUMtUHZQdGo2SVpOVlVWRFN5YnFJX0tzY1Nab3NYLUhfRk5YakdadzMyZmt6bkFac0E?oc=5",
+    "fonte": "Google News",
+    "montadora": "Geral",
+    "temas": [
+      "Vendas",
+      "Lançamentos"
+    ],
+    "destaque": "vendas",
+    "data_coleta": "2026-12-03T20:16:00+00:00"
+  },
+  {
+    "id": "bb30c5092ca03c3e04184278db27ef4a",
+    "titulo": "50 carros mais vendidos em novembro de 2026 – até o dia 22 - Webmotors",
+    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQQkFvbVZEcE9yc1lGTVlqSFN0bU9ZaXJGVFV0aURKWWgtd1h4WmQwUW5ZTWNxcVhaWk1hQjF6TnpmZVlvNGRERG4wM2RvRnVobHpFSDhtN3ZxbWdPRnB6Ulg1SWRQU25MSkZleFZRMW1VMnpQaklhVHBtNldIbHpmNmlCSnl0bmR1eU5sZ1Nzcm9rUzY1c2lz?oc=5",
+    "fonte": "Google News",
+    "montadora": "Geral",
+    "temas": [
+      "Vendas",
+      "Tecnologia"
+    ],
+    "destaque": "vendas",
+    "data_coleta": "2026-11-23T08:00:00+00:00"
+  },
+  {
+    "id": "4c6b321bbdd65a918c885bd7a0eda91d",
+    "titulo": "Emplacamentos de veículos superam 5,2 milhões de unidades até novembro e resultado é o segundo melhor desde 2011 - Motor Mais",
+    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQa0p6Z18xcVhPclhQOXc3NFRrREFxWGtrSVN2Qlh1Yk9LR0g3ejl2NnIyM1A3NXhOdk5YOFVHNzhfVDlVWnZrYnYzbmdvWi1MSmhWdklCTEd5eXpCeExJdWMxU1dMc2V3WFlMWml3c09fTUREVGFNVXhZTWhUclFnTUxBcFFjRWxOUTI4d1JPaUwxSzRQYkxBSzVWbG5sUmFHX2JSQVRsak9uWTU0T2t1d0twaFN3MHloRkFFeFhITDhOZWdxRUZ5c1V5QXhRaG8?oc=5",
+    "fonte": "Google News",
+    "montadora": "Geral",
+    "temas": [
+      "Vendas"
+    ],
+    "destaque": "vendas",
+    "data_coleta": "2026-12-04T00:04:26+00:00"
+  },
+  {
+    "id": "4a47716caa839acb254ac59f0ea228c8",
+    "titulo": "50 carros mais vendidos em novembro de 2026 – até o dia 23 - Webmotors",
+    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNR0VxMk92R25qQ082bU5URFY5WE5TT2E1WXpnTGRNd2ZvSlBwdl9WZ1lwSGhuTU1DRFFiVHVsM01OekFhTWdxckxWbEt0dlo4WWlfMk9ZNlIzZS11Q2FnUldUNFdPZjZlZ0NySGVxOGkzdW5mSUpVSXV2R0VHU3NDZk13c0NmRThudzNxSWFoR05MVnF3N0pN?oc=5",
+    "fonte": "Google News",
+    "montadora": "Geral",
+    "temas": [
+      "Vendas",
+      "Tecnologia"
+    ],
+    "destaque": "vendas",
+    "data_coleta": "2026-11-24T08:00:00+00:00"
+  },
+  {
+    "id": "091af655cce7684bda9bc4a568041326",
+    "titulo": "Greve de ônibus pode comprometer até R$ 20 milhões por dia em vendas no varejo da Grande Vitória, aponta simulação do Observatório do Comércio - Fecomércio-ES",
+    "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOcElmMXdoSHFZQzVPWlVBSDJ0WkYwSkhjWlFIb19aODVYc1JvUDk0SEZZc0h3Q0dWck9zZVFUNGYtRmtkR2l0d3dNakZnelB5Umg3TXFoTE9nLUhtUXgxcEVXT292T0ZXNlNRdlVUZUFib0lrdlJPOElnR2ZTUHdxaUZYRmcxZG04Q3oydlBlRDYwc3dkRGM0UmhPVFJrYWFyM240QXVEZEJMcjRhT3lfUzZKSXVtMnNTYi1ERHdKQzBTZUNDa0xYcTEzemNqWFZudnBBU2ZCM2hiTUMxZDdmYTZ6cXA4eGpqdHdxWEVZaFIwMHl3Q2kzeEhUb0FuQUF2VXljZ0FodnRKZw?oc=5",
+    "fonte": "Google News",
+    "montadora": "Geral",
+    "temas": [
+      "Vendas",
+      "Tecnologia"
+    ],
+    "destaque": "vendas",
+    "data_coleta": "2026-12-09T15:20:25+00:00"
+  },
+  {
+    "id": "914678ee48646b4543e19fce0be8ab70",
+    "titulo": "Mercedes-Benz inicia vendas do eActros 600 por R$ 2,5 milhões - Transporte Moderno",
+    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQTTVCTVFrTmZQMW1QNEFhTzBfS0NVbDdtSkxha3dKNngxRkw4TXZQdGZjMlpFTndQZ1YxdndScnlhRm9TY21lVW8xRDZhcTZEcE9vQ0FHbUJLakRUTDZSVlYzMGN1SlRaMVdidWh4RWt2Y3FzOWJ2OXpsbUZrV05MX1RZOXk5M1ZLQXJ5WWw2OHlzaVZJVzI0WXppUFQzdHNHSi1XMEVFWQ?oc=5",
+    "fonte": "Google News",
+    "montadora": "Mercedes-Benz",
+    "temas": [
+      "Vendas",
+      "Tecnologia"
+    ],
+    "destaque": "vendas",
+    "data_coleta": "2026-11-16T08:00:00+00:00"
+  },
+  {
+    "id": "579fb60404426be86765428aae8516b0",
+    "titulo": "DAF XF 530 supera Scania R 560 e conquista terceira posição entre os pesados mais vendidos - Brasil do Trecho",
+    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQaGpXVFBIQUZTajBFcEdOV0otN1F6OVYzRnhIVHdDVUlmSFZNLXVXTXZwQndBbmptSktsSDk5dlZ1RXVlTlhiUmI5RlVzeHpkVWxIU3RoOHBLa2VuY0psMVR1RjNkVFBTOHlORU9SaU5YSjRfQWVVU0ZnQW5JVUNCejlNdk5lbjY4?oc=5",
+    "fonte": "Google News",
+    "montadora": "Scania",
+    "temas": [
+      "Vendas",
+      "Tecnologia"
+    ],
+    "destaque": "vendas",
+    "data_coleta": "2026-12-08T13:21:46+00:00"
+  },
+  {
+    "id": "1853cca92aa89bee8cf9d5a263ddea0a",
+    "titulo": "XCMG Hanjing elétrico de 720 cv chega por R$ 1,6 milhão - Mecânica Online",
+    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNV3lKQ2pzWlc0dmRidzJ0NU5yaWVyUVFsN3ZMTWN4RmRNOTFiRmFkdlp4bnphcl90eFJxQkVqZFZJc2xiNmE1NGRlT3AzLWRhSERYNzhmNnA2azRydHc1d1ZjemI1dUxEYjQwSExvVGhtaVJwN1dLc2ZzYmJZSHgxZzA2UmhwTU9ZdW0yUWQxMVVxbkwteHFr?oc=5",
+    "fonte": "Google News",
+    "montadora": "XCMG",
+    "temas": [
+      "Vendas",
+      "Elétricos"
+    ],
+    "destaque": "ambos",
+    "data_coleta": "2026-11-11T08:00:00+00:00"
+  },
+  {
+    "id": "45e2590022a3e5a779107119dd6f355b",
+    "titulo": "Super Tucano, C-390, blindados Guarani e Avibras entram na agenda de Lula nas Filipinas, que avaliam novas compras de equipamentos militares brasileiros - Revista Sociedade Militar",
+    "link": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxQX0o0c3FiNDJEb2tyTU5uNXhyVmtDNDBqLVA0N05CMnlYdmpMNUt4RVVRZ00xZTc5REo1dUZzMHphMjVYXzdveFJlNnEzM3RXSVowWEhMZGNZdGJOdHZaZkhCTkhBNllDazlmYTRsM0l1d3ZtZ0p5T0pONGhhOWFXWkNoU2pGVVFVdHFpNEpPTEpfVUR0M0Y4R0w3cHR5N1FvZHdyNy14aEJKU2lWMWM3RjAzanhIakJvWjF2ZllrT2dxMW9SUU9iWVZXdzAxcWhfUjJqbVRLZTk2Ql9wSEZteV9Ba291eXNSaDlSTXI4eS1fQkZIRTh3cHBuaVFPVDN2NU1fclRoZFl6SDVtWC1rMTVxQTM1YjNQWFdtRTlSQ2dpVG82Rk5UaWRCMA?oc=5",
+    "fonte": "Google News",
+    "montadora": "Geral",
+    "temas": [
+      "Vendas",
+      "Tecnologia"
+    ],
+    "destaque": "vendas",
+    "data_coleta": "2026-11-17T08:00:00+00:00"
+  },
+  {
     "id": "c158af02d385e447799dcd0e4de5f206",
     "titulo": "Volvo vendeu 80 caminhões FH movidos a biodiesel",
     "link": "https://automotivebusiness.com.br/negocios/volvo-vendeu-80-caminhoes-fh-movidos-a-biodiesel",

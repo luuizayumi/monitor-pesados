@@ -1,5 +1,156 @@
 [
   {
+    "id": "88aca59052475e63a3e129dc6dd3a428",
+    "titulo": "Mercedes-Benz faz acordo com trabalhadores e descarta fechar fábricas na Alemanha",
+    "link": "https://automotivebusiness.com.br/industria/mercedes-benz-faz-acordo-com-trabalhadores-e-descarta-fechar-fabricas-na-alemanha",
+    "fonte": "Automotive Business",
+    "montadora": "Mercedes-Benz",
+    "temas": [
+      "Geral"
+    ],
+    "destaque": "normal",
+    "data_coleta": "2026-12-11T04:12:52.885150"
+  },
+  {
+    "id": "3d0d04aa8c6bd200c6e11da151492205",
+    "titulo": "acordoMercedes-Benz faz acordo com trabalhadores e descarta fechar fábricas na A...10 dez 2026",
+    "link": "https://automotivebusiness.com.br/noticias/mercedes-benz-faz-acordo-com-trabalhadores-e-descarta-fechar-fabricas-na-alemanha",
+    "fonte": "Automotive Business",
+    "montadora": "Mercedes-Benz",
+    "temas": [
+      "Geral"
+    ],
+    "destaque": "normal",
+    "data_coleta": "2026-12-11T04:12:52.885169"
+  },
+  {
+    "id": "8a811e2edfaf558deba246ac6d85734b",
+    "titulo": "Suspensys em Resende: a parceria de mais de uma década que fortalece o Consórcio Modular da VW Caminhões e Ônibus.",
+    "link": "https://www.autodata.com.br/workstudio-autodata/2026/12/10/suspensys-em-resende-a-parceria-de-mais-de-uma-decada-que-fortalece-o-consorcio-modular-da-vw-caminhoes-e-onibus/142578/",
+    "fonte": "AutoData",
+    "montadora": "Geral",
+    "temas": [
+      "Tecnologia"
+    ],
+    "destaque": "normal",
+    "data_coleta": "2026-12-11T04:12:55.687309"
+  },
+  {
+    "id": "3f82c4c69c48bbb3d6de73f270395b62",
+    "titulo": "Letsara amplia frota com 80 caminhões Volvo B100 Flex para uso de biodiesel puro",
+    "link": "https://frotanews.com.br/letsara-compra-80-caminhoes-volvo-fh-b100-flex-biodiesel/",
+    "fonte": "Frota News",
+    "montadora": "Volvo",
+    "temas": [
+      "Tecnologia"
+    ],
+    "destaque": "normal",
+    "data_coleta": "2026-12-11T04:12:57.071180"
+  },
+  {
+    "id": "004d1183f5e2fef12d3895d6a381a4e1",
+    "titulo": "Anfavea: Produção, vendas e exportação de caminhões caem em 2026 - Blog do Caminhoneiro",
+    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxONVA4eFczblpQWm0xLUlYdWU1cmthdVZELUFhTUFYZlJYYlZoZWdneDFOZ2xIM2NJYXRLeVhDTTF1QU90ZlduN3lGMUtWS3pfdzBtXzZhbV9iZzFKR0ppb0VJc2tzbEhNTnlyYzJZYUxxYmhfS2wxMUNWMF9aSE50VE1EU3RfRlhlM2Z0d2RDUnlyNEpHQzFRRGJaRWltV1Nrb08tdUVTQWU4NnVOSUo3Rm9uYjRvb292V3Jn?oc=5",
+    "fonte": "Google News",
+    "montadora": "Geral",
+    "temas": [
+      "Vendas"
+    ],
+    "destaque": "vendas",
+    "data_coleta": "2026-12-10T15:01:48+00:00"
+  },
+  {
+    "id": "a12b63ad8589274122d4b4e0e7c2bb25",
+    "titulo": "“O transportador quer comprar caminhão, mas precisa de confiança para investir”, diz VP de vendas da Volkswagen - Agência Transporte Moderno",
+    "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQYl92N09LakJxenZEN1RvaGNreGJTTVRCeTlrbHQ3QUtzbFByNF9vSTRjLVltNWt6T0lYc2pIRldkSFhEOTFsQ1lpM0NnVmo4QWJLY19uaG9TYkYwSTRJUjZBNllTRFgyQ2dSSHROdDBFckVDYjVJN1huanhLWHZ0MldVZF9iLWNIbTZmVk10dFJ3dlVRbWV4VGtoLUZxV0pxODZ2VVZrc0hta2NnLU5qazFnR193cnpBVjA5MGppd0V6RDBaZ3dyX1RKUzJxeFBSdGU0blpKTldEZTdGZUREOUhCdUNLRVU?oc=5",
+    "fonte": "Google News",
+    "montadora": "Volkswagen",
+    "temas": [
+      "Vendas",
+      "Tecnologia"
+    ],
+    "destaque": "vendas",
+    "data_coleta": "2026-11-27T08:00:00+00:00"
+  },
+  {
+    "id": "e17d2cb5d2a66874ca5fd9f602f4aaea",
+    "titulo": "Com venda negociada há 3 anos, grupo deve faturar R$ 1 bi com ônibus na Capital - Campo Grande News",
+    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOR1F2VWs2dUxOR0hwRXNSTFBKUFJrb2g2YWxSRzV4emtwUzJXNWk0UmIzU2FBbkJJNkV1RmwxNllEUkZVT1l6MndYSUxnZFFwMmJ5MlNNOHhTNHEzZDdfZUlnSWx5TmthYWpwSHpweTcyeEFIb254QlZHMkxVdXpmdUgxOUxyRTVNal96blFhRTE5UkIzdjlGVjlsaklBNjlISnRBU2lEN3ZKSmRkTF9HSWdGMEdTd2VHNG9WS1c3T0pUd1ZILWdN?oc=5",
+    "fonte": "Google News",
+    "montadora": "Geral",
+    "temas": [
+      "Vendas",
+      "Tecnologia"
+    ],
+    "destaque": "vendas",
+    "data_coleta": "2026-11-27T08:00:00+00:00"
+  },
+  {
+    "id": "c76181eee819448b4182e4b4afc49936",
+    "titulo": "Mais de 265 mil veículos já foram vendidos este ano na Bahia, com alta de 10% - negociosba.com.br",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQNG9YMUNLR21KTUVwRENtbEJra0FRVmZia3dvQkUzdlhWNVlLVGt3czBPZzlVTXJSRTNMRHZaa1JScm8wTjNtRlhHdUx4OUY0N1p4V0Z4N01PZTlNN3NaR2FSUkJCbVB5a1hwRUo1UXhQT3pOakozNlRrdTl4WWFKNUxuc1JTUzdkeGlaQnNReTBUMVAtdTJoTGtHU0tIbHhnbUVReElMSFlSMEhNdDhDQw?oc=5",
+    "fonte": "Google News",
+    "montadora": "Geral",
+    "temas": [
+      "Vendas",
+      "Tecnologia"
+    ],
+    "destaque": "vendas",
+    "data_coleta": "2026-12-11T03:03:11+00:00"
+  },
+  {
+    "id": "4fa1b4e48b0d3b1544d9583c88fc5b65",
+    "titulo": "Mercado de ônibus acumula queda de 8,5% nas vendas, 11,9% na produção e 31,4% nas exportações; setor terá novos desafios em 2027 com fim da escala 6×1 e reforma tributária - Diário do Transporte",
+    "link": "https://news.google.com/rss/articles/CBMiswJBVV95cUxORTJzQm0yQjMtRjNoZUZ1VGEwanNIYnowY3FBTFdiYXpKWFpvNnB5V0E4Qkl2b0twRUVlSkVYbnhfTVdCcUVsV19MNnJ1RjdXbS12WUZIZjlWMGlvV0VXUm91QWUzSHZtQXkyby1zVE4temt0R3JjUnZyRzFfVy1ZMWlmaHp1Zk5xZ0Q2MDdKUGdDbGx1dG51LWoybVdraGwwOGpXTjZxODM5Vk9RM2RiYVJndFg1SkQxUzBHUy1TVWNBQXN2TmpLM3FYcjRpcjdOaUdCeWxjdXpSWU1zcDg4RnVmb19vc2tBX1lreG5tUENwVVhqQmF2bTRGRUpnc1A3T3JOdXFINzljel8wZFA2SkVzSUdObmMyQnNJcGlKckpPdWZNa18yLUJVNW9pQlgtX0Ew0gG4AkFVX3lxTFAtWFMybTVyWHIwZ1ZoZ19wR1dXSXlRY0hnVEJiZjhReE82clFLZ1hMRng2UlN0NjFJZmlQc2ZoSU50dVN2bVQtQ1VlX0FMV25uN2lqUXRtenFUN2N1aWhucTlJYTVpQjZQYlRlcVhJQzh3U2NJNUhvZ2VWd3NZR21ad0NhNEtlNXN0Umo3U3ZFYmpXWnoyc05uWlFzVnMxYmRsTnV4Ql9RQWNvWlhIZkk0TjkySGdKSkd4eV9tN0VodnRYNHdtMFQ5b3dVUFRtOGNuX3h4dFQzalJ1dkpqNlpKYWdxeHBmN0F0QnRTUnhzUW9MZF96TnlQRUZiOXVZZ1hSQTZBVzNhd2VYZU02YklIVFBUY0hUNkgxSGI5b0ZEQUZyUGE4MmJ1bXVabUp6emo1MnRORk12YQ?oc=5",
+    "fonte": "Google News",
+    "montadora": "Geral",
+    "temas": [
+      "Vendas",
+      "Lançamentos",
+      "Tecnologia"
+    ],
+    "destaque": "vendas",
+    "data_coleta": "2026-12-10T11:12:53+00:00"
+  },
+  {
+    "id": "ea7bd82cf6816906423b19d22b635b01",
+    "titulo": "Os 50 carros mais vendidos no Brasil em novembro de 2026 - CAR.BLOG.BR",
+    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQbkh1VW01VE1MNXpDTG9zSXluVkpsdDlXcFFoNGVxc2FlLTgxUGQ2TV93VFpNZ2pZN21aS0o4SGpZdVVlUFhOV0xXRVNWZThLWGhKRk5NSnJJTndqdEIyaktNQ3d3YUJlNzVaY1F0WE5jME9SSEs5enR1REhUMFl3cm1oVVhUQmJSbjBGaUIxUQ?oc=5",
+    "fonte": "Google News",
+    "montadora": "Geral",
+    "temas": [
+      "Vendas"
+    ],
+    "destaque": "vendas",
+    "data_coleta": "2026-12-04T00:21:00+00:00"
+  },
+  {
+    "id": "ee151ef34e7153681eb9767ae7c17501",
+    "titulo": "Híbridos mais vendidos: ranking dominado por chinesas tem Toyota solitária - UOL",
+    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPcDlxSGlfejR1ei01Y1pGRUp1bU9VV2UyeHdrQXFIYjFnazRTZU04OXNCMF8yZlk0aEVYR0NoZVFuRE52aGt0S1NoQ2FFTjM4U2YydjJVSjd3eWVISGFteEZrYlhkUzhaaWZvcXZPTmJyRXhPcGJmOTR3WEZ1dl9rUzVrZHk1eWY5RTNPbXFEMzk0SDQ4QnZKeHBpQmJ5Ty1NVFVvQmdiQlYxa05kcldURVU5R3EtMmI0ZHpLbjV1S3owMFU1bVpVdklsY0E2QXZQSGc?oc=5",
+    "fonte": "Google News",
+    "montadora": "Geral",
+    "temas": [
+      "Vendas",
+      "Tecnologia"
+    ],
+    "destaque": "vendas",
+    "data_coleta": "2026-12-08T13:30:00+00:00"
+  },
+  {
+    "id": "5677a4dae7a3a529edff6720ed5bac01",
+    "titulo": "Mercedes-Benz inicia vendas do eActros 600 por R$ 2,5 milhões - Agência Transporte Moderno",
+    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQTTVCTVFrTmZQMW1QNEFhTzBfS0NVbDdtSkxha3dKNngxRkw4TXZQdGZjMlpFTndQZ1YxdndScnlhRm9TY21lVW8xRDZhcTZEcE9vQ0FHbUJLakRUTDZSVlYzMGN1SlRaMVdidWh4RWt2Y3FzOWJ2OXpsbUZrV05MX1RZOXk5M1ZLQXJ5WWw2OHlzaVZJVzI0WXppUFQzdHNHSi1XMEVFWQ?oc=5",
+    "fonte": "Google News",
+    "montadora": "Mercedes-Benz",
+    "temas": [
+      "Vendas",
+      "Tecnologia"
+    ],
+    "destaque": "vendas",
+    "data_coleta": "2026-11-16T08:00:00+00:00"
+  },
+  {
     "id": "dc600abe90e37eff64cf90734a292d47",
     "titulo": "2.Parceira de Mercedes e BMW cria bateria capaz de carregar em menos de 40 segundos",
     "link": "https://www.estadao.com.br/jornal-do-carro/produto-e-lancamentos/parceira-de-mercedes-e-bmw-cria-bateria-capaz-de-carregar-em-menos-de-40-segundos/",

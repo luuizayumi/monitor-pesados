@@ -1,5 +1,181 @@
 [
   {
+    "id": "aea3f9ccd67fb44076899c5d6e9efac8",
+    "titulo": "BAIC anuncia seus executivos para vendas, pós-vendas e logística",
+    "link": "https://www.autodata.com.br/noticias/2026/12/11/baic-anuncia-novos-executivos-para-vendas-pos-vendas-e-logistica/142657/",
+    "fonte": "AutoData",
+    "montadora": "Geral",
+    "temas": [
+      "Vendas",
+      "Tecnologia"
+    ],
+    "destaque": "vendas",
+    "data_coleta": "2026-12-11T21:14:43.492726"
+  },
+  {
+    "id": "78c4dab5e50e183297f9ba4519de051a",
+    "titulo": "Iveco acredita em retração do mercado caso orçamento do Move 3 não seja aprovado",
+    "link": "https://www.autodata.com.br/noticias/2026/12/11/iveco-acredita-em-retracao-do-mercado-caso-orcamento-do-move-3-nao-seja-aprovado/142710/",
+    "fonte": "AutoData",
+    "montadora": "Iveco",
+    "temas": [
+      "Geral"
+    ],
+    "destaque": "normal",
+    "data_coleta": "2026-12-11T21:14:43.492741"
+  },
+  {
+    "id": "c33784c1a79e97fdba744f9b9cb3eb5b",
+    "titulo": "Metalúrgicos da Scania aprovam acordo de flexibilidade válido até 2028",
+    "link": "https://www.autodata.com.br/noticias/2026/12/11/metalurgicos-da-scania-aprovam-acordo-de-flexibilidade-valido-ate-2028/142654/",
+    "fonte": "AutoData",
+    "montadora": "Scania",
+    "temas": [
+      "Tecnologia"
+    ],
+    "destaque": "normal",
+    "data_coleta": "2026-12-11T21:14:43.492743"
+  },
+  {
+    "id": "ed7aed964cc67089de4d1ddb20edcf1c",
+    "titulo": "Aeroporto do Recife inicia operação com ônibus elétricos da chinesa Zhongtong",
+    "link": "https://www.autodata.com.br/noticias/2026/12/11/aeroporto-do-recife-inicia-operacao-com-onibus-eletricos-da-chinesa-zhongtong/142670/",
+    "fonte": "AutoData",
+    "montadora": "Geral",
+    "temas": [
+      "Elétricos",
+      "Tecnologia"
+    ],
+    "destaque": "eletrico",
+    "data_coleta": "2026-12-11T21:14:43.492745"
+  },
+  {
+    "id": "9af9bbb8400c597b87119ba6b00cb985",
+    "titulo": "Frota envelhecida: o custo de manter caminhões e ônibus além da vida econômica",
+    "link": "https://frotanews.com.br/frota-envelhecida-o-custo-de-manter-caminhoes-e/",
+    "fonte": "Frota News",
+    "montadora": "MAN",
+    "temas": [
+      "Geral"
+    ],
+    "destaque": "normal",
+    "data_coleta": "2026-12-11T21:14:44.698953"
+  },
+  {
+    "id": "f85f6bbd398a8372f0dd5c5cb8e973fa",
+    "titulo": "5.Toyota vende mil Hilux elétricas para fazer trabalho pesado em mineradora",
+    "link": "https://www.estadao.com.br/jornal-do-carro/marcas-e-estrategias/toyota-vende-mil-hilux-eletricas-para-fazer-trabalho-pesado-em-mineradora/",
+    "fonte": "Estradão",
+    "montadora": "Geral",
+    "temas": [
+      "Vendas"
+    ],
+    "destaque": "vendas",
+    "data_coleta": "2026-12-11T21:14:46.508591"
+  },
+  {
+    "id": "5a7b9d9cf0d9ab7a98f4cdc8bd1eaab7",
+    "titulo": "Corteco fornece retentores para modelos de motos mais vendidos no país",
+    "link": "https://www.balcaoautomotivo.com/2026/12/11/corteco-fornece-retentores-para-modelos-de-motos-mais-vendidos-no-pais/",
+    "fonte": "Balcão Automotivo",
+    "montadora": "Geral",
+    "temas": [
+      "Vendas"
+    ],
+    "destaque": "vendas",
+    "data_coleta": "2026-12-11T21:14:52.224202"
+  },
+  {
+    "id": "da05c51d323b5c835a2308d50501a702",
+    "titulo": "Petronas assume fornecimento de lubrificantes da Mercedes-Benz no Brasil",
+    "link": "https://www.balcaoautomotivo.com/2026/12/11/petronas-assume-fornecimento-de-lubrificantes-da-mercedes-benz-no-brasil/",
+    "fonte": "Balcão Automotivo",
+    "montadora": "Mercedes-Benz",
+    "temas": [
+      "Geral"
+    ],
+    "destaque": "normal",
+    "data_coleta": "2026-12-11T21:14:52.224216"
+  },
+  {
+    "id": "d1f6e33c7639b9c347ffcc62754396a4",
+    "titulo": "Mil ônibus adicionais para passageiros serão disponibilizados para atender o feriado do Tet em Hanói em 2027. - Vietnam.vn",
+    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNZTZ6MGg1OFdVQ3pIaEZKQ01ZUFBteGxvNU40U3IzNTVkODE5dU9TYUQwR0RIVkJkMnJoOXNYc3lrTFRpT29JRWpORG0wQzVEbV9iMjJTcUhlNzE1djU4aS03QUlFTHl3NDFPTDJpM1NLenNWQU1tZl95MERRUEZTdjdsUWpqdw?oc=5",
+    "fonte": "Google News",
+    "montadora": "Geral",
+    "temas": [
+      "Vendas",
+      "Tecnologia"
+    ],
+    "destaque": "vendas",
+    "data_coleta": "2026-12-10T13:36:00+00:00"
+  },
+  {
+    "id": "8340a7c09972de68b2f0bab5f865b53c",
+    "titulo": "Sem ônibus, comércio da Grande Vitória pode perder mais de R$ 20 milhões por dia - Folha Vitória",
+    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPcXV6MmNLMGJxbC1iMUNESU5tUFBBcExnMGNPQnhNU3NJSHZGbkNqQ3VGUHBvODlIODgtZTJkaVU1dGxJamZrX1ZpWDRjZHRKT3BPWkRmNXNpWUZiV2pxN0VRVlhTbm1wQ2dlT1EwNUFpM0NHeTM5UTItMjZURno3NzNNTFV3cnMwT0VIc0dlc0ZDY18wRU5LTE04b1F1SDFxclNxU1V3SkdUUngycVNDUThEMGNmblg5NnpDTg?oc=5",
+    "fonte": "Google News",
+    "montadora": "Geral",
+    "temas": [
+      "Vendas",
+      "Tecnologia"
+    ],
+    "destaque": "vendas",
+    "data_coleta": "2026-12-08T22:04:00+00:00"
+  },
+  {
+    "id": "f71250efa30cf978a7808a9988f359a4",
+    "titulo": "Quais foram os 20 carros mais vendidos do Brasil em 2026? Veja o ranking - Mais Goiás",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNb0haVUd0Qmo4MHFGN1BlOTJTeDZWVWQ3S2EzVHZQV2FZNkg5N2RNcGhMM3pnbExoQmlxenZqTUJkMkpPVUFmWnk2TlJQdTZpcWZwQnNZdWVyT0dGU2JOSDJDc2llVEx0YXQtZWJIUVJWbHhGd3NBSkJ4eFBHRDY4M0dFTWh4T1JiNnBTemY4cWZLRnB3ZW9iVmZjYnMwM3p4bGxqR1lVMENVZDQ0N0kya0Fn?oc=5",
+    "fonte": "Google News",
+    "montadora": "Geral",
+    "temas": [
+      "Vendas"
+    ],
+    "destaque": "vendas",
+    "data_coleta": "2026-12-10T12:34:39+00:00"
+  },
+  {
+    "id": "b6f49ac0c4fadd9528278284203b0ca1",
+    "titulo": "Vendas de veículos aceleram em 2026 e Brasil volta a se aproximar de recorde histórico - Rádio Itatiaia",
+    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPQUsxYVBucU1YWnBpRWdFVFZ5ZFYxMV9fazl0TmdxQ1lKMDFGN09KbmEyYXJiNUttSmEzWmFXaDZPLU9rREVYMUxUU2pNYVpXVDI2eC1UbEN2MXdEWjNkRjVia1ZOdHFKdzRibzlJamFxNDRVNzVpMzZaRGFidllkNGZDb1owS1NzT3pTeU54UXdiQ0Z3UnNOblFidGdRTGpYY0dmTjFXMDk5andXNFJubURkY0czUnVfMWszbw?oc=5",
+    "fonte": "Google News",
+    "montadora": "Geral",
+    "temas": [
+      "Vendas",
+      "Tecnologia"
+    ],
+    "destaque": "vendas",
+    "data_coleta": "2026-12-10T13:12:39+00:00"
+  },
+  {
+    "id": "7f06b272535b8b03a2560aeb048c4e2c",
+    "titulo": "COP31: Eletra destaca potencial de 30 mil empregos na cadeia produtiva de ônibus elétricos - Folha do ABC",
+    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQcHFRcnBFcTNiVWQtVXAwcjlLWDFwNlFuRDhoVG15cnJFUlQyTVBONzZHSlpKbFg2N2gyanQzdndLeWNtOEs1bVNPN3NiZm9NaXkyNWY1OWQ3bFVfbzlkZmVFX0dRaDZCaDBmUWJnRDBBWHJXV1ZMclF1dng1czUxNHJwR05zZGtCcXFFUzBCbWJmT1ctVzExY3JkWUVzZDUzSFFISUE4VjBrQTQyaXQzRlg1RjVpYms?oc=5",
+    "fonte": "Google News",
+    "montadora": "Eletra",
+    "temas": [
+      "Vendas",
+      "Elétricos",
+      "Tecnologia"
+    ],
+    "destaque": "ambos",
+    "data_coleta": "2026-11-13T11:11:50+00:00"
+  },
+  {
+    "id": "9795254b46322f6f993dec268d9f6c9e",
+    "titulo": "Mercedes-Benz do Brasil acumula 400 mil motores exportados - AutoIndústria",
+    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPRXhaUEdvNGh4aDBwMkk1Yjd4NGwwWGtaRlNTUXg2MjRvZE0wUmdFVm1YU3ZUSzZwa1o4S2dTb0Jzd0cwcU9zTWNwVl8zR3lsek9rZ1MxMjhOeURad2FxVUxIMlJxUDN2U3NMNEpCWG8ySk0zZ01ZZkVhamU5WjZhbUY0SzdqQlVEcENMeG1aakY3MHZqMzBQWlVlYmhzLVdJZ19QYVVB?oc=5",
+    "fonte": "Google News",
+    "montadora": "Mercedes-Benz",
+    "temas": [
+      "Vendas",
+      "Tecnologia"
+    ],
+    "destaque": "vendas",
+    "data_coleta": "2026-12-07T19:10:00+00:00"
+  },
+  {
     "id": "88aca59052475e63a3e129dc6dd3a428",
     "titulo": "Mercedes-Benz faz acordo com trabalhadores e descarta fechar fábricas na Alemanha",
     "link": "https://automotivebusiness.com.br/industria/mercedes-benz-faz-acordo-com-trabalhadores-e-descarta-fechar-fabricas-na-alemanha",

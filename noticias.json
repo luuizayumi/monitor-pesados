@@ -1,5 +1,66 @@
 [
   {
+    "id": "8ee0a8b1098b5fad80d1365d9ea11b6f",
+    "titulo": "Hitech Electric lança van elétrica EV6 Cargo e apresenta linha 2027 do caminhão E-Work EC31",
+    "link": "https://frotanews.com.br/hitech-electric-lanca-van-eletrica-ev6-cargo/",
+    "fonte": "Frota News",
+    "montadora": "Geral",
+    "temas": [
+      "Lançamentos"
+    ],
+    "destaque": "normal",
+    "data_coleta": "2026-12-13T03:09:50.167626"
+  },
+  {
+    "id": "d50fb2b6a955f9dd3655fe8d464d3b85",
+    "titulo": "3.Quais são as motos mais potentes de até 500 cm³ à venda no Brasil em 2026? Veja o ranking",
+    "link": "https://www.estadao.com.br/jornal-do-carro/motos/quais-sao-as-motos-mais-potentes-de-ate-500-cm-a-venda-no-brasil-em-2026-veja-o-ranking/",
+    "fonte": "Estradão",
+    "montadora": "Geral",
+    "temas": [
+      "Vendas"
+    ],
+    "destaque": "vendas",
+    "data_coleta": "2026-12-13T03:09:52.006021"
+  },
+  {
+    "id": "00db5320f6a26967b438b226b67cfdc9",
+    "titulo": "Anfavea e Fenabrave revisam para cima as projeções de vendas em 2026 - AutoPapo",
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNeFA2c2RQcmxCZDNsNDhwRDRTWnNob2E1cTJSU1NYT0FEYzNVYjNWLUFHeDk4THVNSS1vc3ZDQXVMcXdfUmEtY20zaGZjeVB6OWZaQzZPa3BaQ3ZveGdNbWdHRGNMSnd1d3FiY1o1NnN3Z0dqcHc5M3h5cEZFbDFBeTdwWDlzWUVhZVJEX2FUdWFyTnFySWJqUm5PQzdxRUp1NHR3?oc=5",
+    "fonte": "Google News",
+    "montadora": "Geral",
+    "temas": [
+      "Vendas"
+    ],
+    "destaque": "vendas",
+    "data_coleta": "2026-12-07T14:00:00+00:00"
+  },
+  {
+    "id": "a6b90f839e1da891c1fea8c704748477",
+    "titulo": "BYD tem 94% dos ônibus elétricos vendidos em novembro - EpicGeek",
+    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE56WUNTTWhBRVFuSUljX2gzbkNHZHBxN25NQ2twOFZQbngwajhuSk93YnVoaDAzWUpMNG82dXQxT0diWmtDNmgtaWFMNG9pRUU0QkJienNQSzc4UzB6eXdHTjM1bElSVmVaaDVKekU1OUpGajJYUHd6Tg?oc=5",
+    "fonte": "Google News",
+    "montadora": "Geral",
+    "temas": [
+      "Vendas",
+      "Elétricos"
+    ],
+    "destaque": "ambos",
+    "data_coleta": "2026-12-12T21:00:00+00:00"
+  },
+  {
+    "id": "a1cfbab896645411166849ded7d50d07",
+    "titulo": "Utilitário VW Tempest chega à marca de 2 mil unidades vendidas - Estradas",
+    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOSUFPa3RRTWtONS14WERHaFJWc1RHcTY1alE0UWRnQUJxLTR0SFRDMnlHeTlOZHQ2U1NnNmxid256ZUVjc1JkVm5yUC1nZ0NhVzc3T3Y4bkdXN1o5bTNycFFROWJOcVdETWJYa0JpWVI5a0N4emlibTJPZlM5RGxKYlNXU1Z2bTlxSXJwc0wxWjY?oc=5",
+    "fonte": "Google News",
+    "montadora": "Geral",
+    "temas": [
+      "Vendas"
+    ],
+    "destaque": "vendas",
+    "data_coleta": "2026-11-26T20:16:56+00:00"
+  },
+  {
     "id": "0dadd7978bf05e782e3f1cd5247f6223",
     "titulo": "Vendas globais de eletrificados atingem maior volume em novembro",
     "link": "https://automotivebusiness.com.br/mercado/vendas-globais-de-eletrificados-atingem-maior-volume-em-novembro",

@@ -1,5 +1,132 @@
 [
   {
+    "id": "1275fc0b255a55177946ea8197d8a467",
+    "titulo": "VW Caminhões e Ônibus busca ganhar participação em mercado ainda desaquecido",
+    "link": "https://www.autodata.com.br/noticias/2026/12/14/vw-caminhoes-e-onibus-busca-ganhar-participacao-em-mercado-ainda-desaquecido/142830/",
+    "fonte": "AutoData",
+    "montadora": "Geral",
+    "temas": [
+      "Geral"
+    ],
+    "destaque": "normal",
+    "data_coleta": "2026-12-15T05:30:46.821200"
+  },
+  {
+    "id": "366ce4f41d20a5e57514b05fdb0bb02f",
+    "titulo": "Foton amplia portfólio no Brasil e avalia entrada no transporte de passageiros",
+    "link": "https://www.autodata.com.br/mobility/2026/12/14/foton-amplia-portfolio-no-brasil-e-avalia-entrada-no-transporte-de-passageiros/142331/",
+    "fonte": "AutoData",
+    "montadora": "Foton",
+    "temas": [
+      "Tecnologia"
+    ],
+    "destaque": "normal",
+    "data_coleta": "2026-12-15T05:30:46.821217"
+  },
+  {
+    "id": "591d843630ad9773389dab66da2284bf",
+    "titulo": "Dirigimos o novo Foton Wonder, que vendeu 300 unidades em apenas uma semana",
+    "link": "https://www.autodata.com.br/mobility/2026/12/14/dirigimos-o-novo-foton-wonder-que-vendeu-300-unidades-em-apenas-uma-semana/142279/",
+    "fonte": "AutoData",
+    "montadora": "MAN",
+    "temas": [
+      "Vendas",
+      "Lançamentos"
+    ],
+    "destaque": "vendas",
+    "data_coleta": "2026-12-15T05:30:46.821220"
+  },
+  {
+    "id": "00a8cfb71801fe74fa818ab306e78d60",
+    "titulo": "China convoca montadoras dos Estados Unidos após apoio a veto de venda de veículos chineses",
+    "link": "https://www.autodata.com.br/noticias/2026/12/14/china-convoca-montadoras-dos-estados-unidos-apos-apoio-a-veto-de-venda-de-veiculos-chineses/142832/",
+    "fonte": "AutoData",
+    "montadora": "Geral",
+    "temas": [
+      "Vendas"
+    ],
+    "destaque": "vendas",
+    "data_coleta": "2026-12-15T05:30:46.821232"
+  },
+  {
+    "id": "3823e090b84df2d9ee4260f4f9e8a154",
+    "titulo": "VW Caminhões e Ônibus busca ganhar participação em mercado ainda desaquecido - AutoData Editora",
+    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPOGZuc3U5VE9pckRCNzhLMVNNYVFqMXNOZzRzaG5sV2JJYWhKR3B2ZUJUVlc0aURYdjM3azE4Q3dPQUJNYkhxR0p4SW1yWGxDVWRFekhtcjV2akp4alJYZENnYWVpMDZjakJwckhyM1dhT2xXb1h1dnFEb2NvaHRRcDd5NmFWOGlfdGN1UnZfVmdoemE5Q0hmSGN3Yi1vdDI5blZac1UtMklPM2oyMy1uaDFJLTl3TEtqdWJhOGQwbGhlZzJ6QU91X09zM0g?oc=5",
+    "fonte": "Google News",
+    "montadora": "Geral",
+    "temas": [
+      "Geral"
+    ],
+    "destaque": "normal",
+    "data_coleta": "2026-12-14T19:35:00+00:00"
+  },
+  {
+    "id": "2a2129190d9c74c77f084e65be8c13cd",
+    "titulo": "Mesmo diminutas, vendas de caminhões elétricos recuam 15,5% no ano - AutoIndústria",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOZnhDbU11dm9PdHpVNjVuUE5UUG0ybDFIZXN5X1FjUVl1OHdEMkJjUHcwY1RTVGJtOE1leVoyWDJBZ2JJZlR2V2M1UTVaYXBERVc1azJTbjFRMVplVVY1VDJWN3RLREdTOTZhajdPZXk4c1p3ZlZsWXdNcV95LTdUZnI1TFJaQXdLX2RNTjNlUWJTclZ4cGlqQmpvUmdfX3R3SEVOWlJEcmxneUtp?oc=5",
+    "fonte": "Google News",
+    "montadora": "Geral",
+    "temas": [
+      "Vendas",
+      "Elétricos",
+      "Tecnologia"
+    ],
+    "destaque": "ambos",
+    "data_coleta": "2026-12-14T17:14:00+00:00"
+  },
+  {
+    "id": "62d872199149c326422a5ec698508d7a",
+    "titulo": "VW Delivery 11.180 a poucos dias de confirmar mais uma vez a liderança - AutoIndústria",
+    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOaVlSbzVrNFFmYlVuNEpoOE1kRjVKeGxsSXBubWl5X0VrcDhfYk4tMnNTVlBScEtCLUhHVjAyUnA5WDUyQ0M0N2ROMFFJZnFrTVlwZ21QTFFsVENxMWFIVnQ2SGV3NDZaNERxWFY1RF9wNC1Ba2F4WHFHZTFyZmpiSWxmYV9iNFBDS0dhdkVpTVBoS09zdWtZS2pVeFFWV1BCRHJSRUZScTBMTUpNdEJ2d1R2cVFBdw?oc=5",
+    "fonte": "Google News",
+    "montadora": "Geral",
+    "temas": [
+      "Tecnologia"
+    ],
+    "destaque": "normal",
+    "data_coleta": "2026-12-14T18:04:00+00:00"
+  },
+  {
+    "id": "54bea203f99cc514022ee647ab4293ea",
+    "titulo": "50 carros mais vendidos em novembro de 2026 – até o dia 29 - Webmotors",
+    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNWGhoTkM1Yl9lU1hpbmJXc0JlMW80cVdhU3VrNXRBUmNQQmR5eVV2Z0JpcS0tSmdhNzFkRzJyaVlQdFByel9ac1hlc1FDWW02VGhXNE54TWhybVdGQ2h2VlVzaWRraHBIamJWVFlZaFBESVhuUGFxeVlhQnRGTjdEUTBUb3RKa2Z0eVZ5eW0xbnY0TnVBNXhR?oc=5",
+    "fonte": "Google News",
+    "montadora": "Geral",
+    "temas": [
+      "Vendas",
+      "Tecnologia"
+    ],
+    "destaque": "vendas",
+    "data_coleta": "2026-11-30T08:00:00+00:00"
+  },
+  {
+    "id": "9fe825563e5dce9db3ff020ab1d90e02",
+    "titulo": "Volkswagen Tempest atinge 2 mil unidades vendidas após estreia - CAR.BLOG.BR",
+    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNaGxLVEY1eVJvZ1lkeERrQUN0YWJmWGoxQU5nYWZVbzZiaE05VDJsU1JqLWd0YlBMeG1lVUttMmgtXzM5WVdNVm52cThwbHRlSUNhMmRrOW4zRXd4bnVJdzhRYmlyX080OExLdVVlSmdYMzE4UnM4RzVmWTdpejZRNXhZRGFJQQ?oc=5",
+    "fonte": "Google News",
+    "montadora": "Volkswagen",
+    "temas": [
+      "Vendas",
+      "Lançamentos",
+      "Tecnologia"
+    ],
+    "destaque": "vendas",
+    "data_coleta": "2026-11-27T08:00:00+00:00"
+  },
+  {
+    "id": "81b82c72c4e241f0de4f48b8529bfd99",
+    "titulo": "GWM, pós-venda, revisão automotiva, peças automotivas, concessionárias, manutenção automotiva - Mecânica Online",
+    "link": "https://news.google.com/rss/articles/CBMisgJBVV95cUxQZFdpWTZKZHJiRTg5d2xuYkQ5NFI3ZW5FbVNEYmVZbGZQMFhyc0hablZRZ0RTNTdOM1d5NUtXZDlJSHFzLUYzNm5aMGlJUndPQnpsTUt3N3dTZE03eFhZRGpPMWlaTThYeEtIR0RMUUhFWVFlc1A4cFpKUmFIU3hKRnVmVlRQUTBkUTcxcFhRYTQ4YWtqaHlsZWlsNk9NTGpiNmdPcUZQcTJOQjJkaXp1Ni1YYTJfSEhvekJuVV9fdGtBclRTTm1NVXdaNHppUjNOWVFDVzZmdlR0cjBoZmVSMThCbXhPVXZTeTA2NDF1VEVKNThld1FaRG5Ra1RzLVJjUk1ZN0RsVnNjODdpUFlub1MzV19ISzdicDdjNlhqZC1yNnRwX0U3c2xWOElNNnNybVE?oc=5",
+    "fonte": "Google News",
+    "montadora": "MAN",
+    "temas": [
+      "Vendas",
+      "Tecnologia"
+    ],
+    "destaque": "vendas",
+    "data_coleta": "2026-12-13T15:02:26+00:00"
+  },
+  {
     "id": "119dc26b0a15665a5b06b745df86f610",
     "titulo": "Carros mais vendidos nos EUA: Ram e Honda disparam em ranking de 2026 - Vrum",
     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPYVU5SWttRlg2YngzMnFpV0hIRDdfMzdheGRfNkF0d2dlckNJWTFUQWFvbUpVZVJhMWpRdUJmVGNjeVVzQXZwTkJuallwOHQwVnhvOWFrd1NUMWNibGhTX3ZpellKaEFVZ2E0R3NjZlBlOWV3dkRab2pwc1VuUTFhTnV0VTh5MjZOU0JTZkt6bTh1aWRTTjhyU052bGJYbWs2a1NyTllkZ2gwcDcxV3FKczNJdWFjeTZyU2tuekJn?oc=5",

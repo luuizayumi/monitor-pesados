@@ -1,5 +1,141 @@
 [
   {
+    "id": "d1d1367893b07aa60288344e4c14b1c0",
+    "titulo": "ônibus elétricosZhongtong expande atuação no Brasil e busca fábrica de R$ 100 milhões",
+    "link": "https://automotivebusiness.com.br/noticias/zhongtong-expande-atuacao-no-brasil-e-busca-fabrica-de-r-100-milhoes",
+    "fonte": "Automotive Business",
+    "montadora": "Geral",
+    "temas": [
+      "Vendas",
+      "Elétricos"
+    ],
+    "destaque": "ambos",
+    "data_coleta": "2026-12-16T21:53:13.287746"
+  },
+  {
+    "id": "753ec8d57b45f375c0f95015dc1e5a25",
+    "titulo": "Jetour soma 10 mil veículos vendidos no Brasil e prepara produção nacional",
+    "link": "https://www.autodata.com.br/noticias/2026/12/16/jetour-soma-10-mil-veiculos-vendidos-no-brasil-e-prepara-producao-nacional/142993/",
+    "fonte": "AutoData",
+    "montadora": "Geral",
+    "temas": [
+      "Vendas"
+    ],
+    "destaque": "vendas",
+    "data_coleta": "2026-12-16T21:53:15.584127"
+  },
+  {
+    "id": "d6ee2a82bed9b9f914523fb780314c0f",
+    "titulo": "Frota envelhecida e avanço de chineses impulsionam negócios da Mobensani",
+    "link": "https://www.autodata.com.br/noticias/2026/12/16/frota-envelhecida-e-avanco-de-chineses-impulsionam-negocios-da-mobensani/143032/",
+    "fonte": "AutoData",
+    "montadora": "Geral",
+    "temas": [
+      "Geral"
+    ],
+    "destaque": "normal",
+    "data_coleta": "2026-12-16T21:53:15.584140"
+  },
+  {
+    "id": "87dba18ef875d7df2459afbe1c6f1106",
+    "titulo": "Sambaíba prepara garagem de alta tensão para ampliar frota de ônibus elétricos em São Paulo",
+    "link": "https://www.autodata.com.br/mobility/2026/12/16/sambaiba-prepara-garagem-de-alta-tensao-para-ampliar-frota-de-onibus-eletricos-em-sao-paulo/142537/",
+    "fonte": "AutoData",
+    "montadora": "Geral",
+    "temas": [
+      "Elétricos",
+      "Tecnologia"
+    ],
+    "destaque": "eletrico",
+    "data_coleta": "2026-12-16T21:53:15.584144"
+  },
+  {
+    "id": "297e97580d690b98529358c13f6e1bba",
+    "titulo": "VW Caminhões e Ônibus inicia teste com diesel renovável da Be8",
+    "link": "https://www.autodata.com.br/noticias/2026/12/16/vw-caminhoes-e-onibus-inicia-teste-com-diesel-renovavel-da-be8/143025/",
+    "fonte": "AutoData",
+    "montadora": "Geral",
+    "temas": [
+      "Tecnologia"
+    ],
+    "destaque": "normal",
+    "data_coleta": "2026-12-16T21:53:15.584161"
+  },
+  {
+    "id": "7f7b26ea96c39c6e7bc9efa15d75ec67",
+    "titulo": "Braspress recebe mais 30 Mercedes-Benz eSprinter e torna a unidade Cantareira 100% elétrica",
+    "link": "https://frotanews.com.br/braspress-cantareira-100-eletrica-mercedes-benz-esprinter/",
+    "fonte": "Frota News",
+    "montadora": "Mercedes-Benz",
+    "temas": [
+      "Vendas"
+    ],
+    "destaque": "vendas",
+    "data_coleta": "2026-12-16T21:53:16.825082"
+  },
+  {
+    "id": "6de73471bd448bf6f496143b10b8f597",
+    "titulo": "Sulista amplia e renova frota com DAF e Volvo para atender contratos de 2027",
+    "link": "https://frotanews.com.br/sulista-investe-ampliacao-frota-2027/",
+    "fonte": "Frota News",
+    "montadora": "Volvo",
+    "temas": [
+      "Tecnologia"
+    ],
+    "destaque": "normal",
+    "data_coleta": "2026-12-16T21:53:16.825094"
+  },
+  {
+    "id": "e84ed6205e10b9f5fe64a4ed3f1ae81a",
+    "titulo": "4.BYD leva caminhão elétrico ao transporte pesado e amplia opções para frotas",
+    "link": "https://www.estadao.com.br/jornal-do-carro/studio/byd-leva-caminhao-eletrico-ao-transporte-pesado-e-amplia-opcoes-para-frotas/",
+    "fonte": "Estradão",
+    "montadora": "Geral",
+    "temas": [
+      "Elétricos",
+      "Tecnologia"
+    ],
+    "destaque": "eletrico",
+    "data_coleta": "2026-12-16T21:53:18.330867"
+  },
+  {
+    "id": "5b473d726f35ce64774e8258e110ac7c",
+    "titulo": "Actioil integra portfólio da bproauto, marca de pós-venda da Stellantis",
+    "link": "https://www.balcaoautomotivo.com/2026/12/16/actioil-integra-portfolio-da-bproauto-marca-de-pos-venda-da-stellantis/",
+    "fonte": "Balcão Automotivo",
+    "montadora": "Geral",
+    "temas": [
+      "Vendas"
+    ],
+    "destaque": "vendas",
+    "data_coleta": "2026-12-16T21:53:22.307481"
+  },
+  {
+    "id": "0551d394a1dc24e6b5b199d6cb1ee414",
+    "titulo": "MANN+HUMMEL chega aos 72 anos no Brasil de olho nas tendências do setor",
+    "link": "https://www.balcaoautomotivo.com/2026/12/16/mannhummel-chega-aos-72-anos-no-brasil-de-olho-nas-tendencias-do-setor/",
+    "fonte": "Balcão Automotivo",
+    "montadora": "MAN",
+    "temas": [
+      "Tecnologia"
+    ],
+    "destaque": "normal",
+    "data_coleta": "2026-12-16T21:53:22.307496"
+  },
+  {
+    "id": "fb7508dca499474426d49d82a05b5af3",
+    "titulo": "Caminhoneiro ganha dos patrões um Scania V8 de mais de R$ 1 milhão depois de 14 anos de trabalho - ND Mais",
+    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNbW1senRHU1dxbnVQd2dURTRZdHE0Vjc1MU1hU2g0YWJaYXNkQ09Ub25kQUI1NVJ0NDRBLU9ILTNDT2hDdkt5SGFLZnRiTEVkdU9fOWZLekpza0RGQ3liTnUyWXBqYnNrQUR1MWNraDR6Rm9tWFl6VHRPbGszelpTSVRtSFY5bUx6R0lkWA?oc=5",
+    "fonte": "Google News",
+    "montadora": "Scania",
+    "temas": [
+      "Vendas",
+      "Tecnologia"
+    ],
+    "destaque": "vendas",
+    "data_coleta": "2026-12-07T08:00:00+00:00"
+  },
+  {
     "id": "35194b29e902dc9996e8c649829364df",
     "titulo": "Medicar amplia sua transição de frota com 20 Mercedes-Benz eSprinter 320",
     "link": "https://frotanews.com.br/noticias-mercedes-benz-medicar/",

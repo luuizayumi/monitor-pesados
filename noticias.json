@@ -1,5 +1,42 @@
 [
   {
+    "id": "35194b29e902dc9996e8c649829364df",
+    "titulo": "Medicar amplia sua transição de frota com 20 Mercedes-Benz eSprinter 320",
+    "link": "https://frotanews.com.br/noticias-mercedes-benz-medicar/",
+    "fonte": "Frota News",
+    "montadora": "Mercedes-Benz",
+    "temas": [
+      "Tecnologia"
+    ],
+    "destaque": "normal",
+    "data_coleta": "2026-12-16T13:24:05.721651"
+  },
+  {
+    "id": "2e6f3f23ca9dd4f56dab7f615ea36e92",
+    "titulo": "BYD coloca nas ruas do Brasil ônibus de 23 metros com 820 cv e quase mil peças a menos que um modelo a diesel - O Petróleo",
+    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQTGU4OUJzNVNybFhtZ2IxYXNObW0yWEYtcmFVTEMzSEU3Q25wbHRFUnNVeDhRSWFMQzFKcC05MElYOFg2blNtU2NIYVdLSzNvUXAwcmhYbkJtLW1DeEJ5eXR4RHo0ZlRUaGY4ZDVmaXdJYXY4dmxWdTFNTjZuVTVQQ051alZTeDRnUGZydy04YUNYdVNXV3oyV1QxRTZEb280Nk5tQ1lJRGVOekVnUDdXNjhWMWJ4NjNxQTl0UEctNGk2QjBuSENmSGxUSmR4N1Nh?oc=5",
+    "fonte": "Google News",
+    "montadora": "Geral",
+    "temas": [
+      "Vendas"
+    ],
+    "destaque": "vendas",
+    "data_coleta": "2026-12-13T15:06:54+00:00"
+  },
+  {
+    "id": "651db666b16e1e9d4e94998fe01ec04b",
+    "titulo": "Polícia Civil prende suspeito de aplicar golpe na venda de caminhão em Charqueadas - portaldenoticias.com.br",
+    "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOYkpzcmMxc3RISnBDMkQ1Yml5SUw1dWJHdWNPY0taQUhkeUlJUDR0aDNiemQ1RGtyejJTU3NrR0pTNk8wQnhuVTNLUVVzYWZha3otV0ZlN0tCU3czeFJLUGhiMXEzdUtCekN3N3Boai00TWg1dU9rTFVzZTE0Wl9Tb2FzcDNDYW9ES2FONUFXdS1XSGxlZnBGY3RjbXNTU0hwbWRuZjZKNloxNGVnWFkzenNrNHJaSDU0NHQ1TUpNOGhVQ1VYN3dyMno1NVBSWVVwRDQ0aERBRmluTC1sNHJnOVp3QVlHcE5MV0hLSHdCRXZaaVF1OUE?oc=5",
+    "fonte": "Google News",
+    "montadora": "Geral",
+    "temas": [
+      "Vendas",
+      "Tecnologia"
+    ],
+    "destaque": "vendas",
+    "data_coleta": "2026-12-10T17:20:00+00:00"
+  },
+  {
     "id": "a2d9675efeea0cc96f8346c9e4560171",
     "titulo": "Volkswagen negocia com trabalhadores cortes na Alemanha",
     "link": "https://automotivebusiness.com.br/industria/volkswagen-negocia-com-trabalhadores-cortes-na-alemanha",

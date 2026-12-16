@@ -1,5 +1,289 @@
 [
   {
+    "id": "a2d9675efeea0cc96f8346c9e4560171",
+    "titulo": "Volkswagen negocia com trabalhadores cortes na Alemanha",
+    "link": "https://automotivebusiness.com.br/industria/volkswagen-negocia-com-trabalhadores-cortes-na-alemanha",
+    "fonte": "Automotive Business",
+    "montadora": "Volkswagen",
+    "temas": [
+      "Tecnologia"
+    ],
+    "destaque": "normal",
+    "data_coleta": "2026-12-16T01:59:53.707002"
+  },
+  {
+    "id": "8a9ee2deb9de87a0de6051fc9f543a20",
+    "titulo": "Foton dobra capacidade de centro de distribuição em Itajaí",
+    "link": "https://automotivebusiness.com.br/fornecedores/foton-dobra-capacidade-de-centro-de-distribuicao-em-itajai",
+    "fonte": "Automotive Business",
+    "montadora": "Foton",
+    "temas": [
+      "Geral"
+    ],
+    "destaque": "normal",
+    "data_coleta": "2026-12-16T01:59:53.707014"
+  },
+  {
+    "id": "e699a225cd047c47010e822a91a9eba1",
+    "titulo": "trabalhoVolkswagen negocia com trabalhadores cortes na Alemanha15/12/2026",
+    "link": "https://automotivebusiness.com.br/noticias/volkswagen-negocia-com-trabalhadores-cortes-na-alemanha",
+    "fonte": "Automotive Business",
+    "montadora": "Volkswagen",
+    "temas": [
+      "Tecnologia"
+    ],
+    "destaque": "normal",
+    "data_coleta": "2026-12-16T01:59:53.707019"
+  },
+  {
+    "id": "aea8400d69df74c0b1b9ef4e811e0cbd",
+    "titulo": "autopeçasFoton dobra capacidade de centro de distribuição em Itajaí15/12/2026",
+    "link": "https://automotivebusiness.com.br/noticias/foton-dobra-capacidade-de-centro-de-distribuicao-em-itajai",
+    "fonte": "Automotive Business",
+    "montadora": "Foton",
+    "temas": [
+      "Geral"
+    ],
+    "destaque": "normal",
+    "data_coleta": "2026-12-16T01:59:53.707022"
+  },
+  {
+    "id": "e931df3c505229e3fd55e404eae68378",
+    "titulo": "trabalhoVolkswagen negocia com trabalhadores cortes na Alemanha15 dez 2026",
+    "link": "https://automotivebusiness.com.br/noticias/volkswagen-negocia-com-trabalhadores-cortes-na-alemanha",
+    "fonte": "Automotive Business",
+    "montadora": "Volkswagen",
+    "temas": [
+      "Tecnologia"
+    ],
+    "destaque": "normal",
+    "data_coleta": "2026-12-16T01:59:53.707025"
+  },
+  {
+    "id": "287fa58cde21a776ef6188421b76da3a",
+    "titulo": "autopeçasFoton dobra capacidade de centro de distribuição em Itajaí15 dez 2026",
+    "link": "https://automotivebusiness.com.br/noticias/foton-dobra-capacidade-de-centro-de-distribuicao-em-itajai",
+    "fonte": "Automotive Business",
+    "montadora": "Foton",
+    "temas": [
+      "Geral"
+    ],
+    "destaque": "normal",
+    "data_coleta": "2026-12-16T01:59:53.707032"
+  },
+  {
+    "id": "3e6cc9cf0f15bcd5ac6ae0ac95bcc50c",
+    "titulo": "Sergio Zimerman ingressa na sociedade da fabricante da Leva Motors",
+    "link": "https://www.autodata.com.br/noticias/2026/12/15/sergio-zimerman-ingressa-na-sociedade-da-fabricante-da-leva-motors/142912/",
+    "fonte": "AutoData",
+    "montadora": "MAN",
+    "temas": [
+      "Geral"
+    ],
+    "destaque": "normal",
+    "data_coleta": "2026-12-16T01:59:56.013440"
+  },
+  {
+    "id": "dfcbdac73f621589290f689164a8e340",
+    "titulo": "VW Caminhões e Ônibus prepara Constellation a gás e mira a distribuição de bebidas",
+    "link": "https://www.autodata.com.br/mobility/2026/12/15/vw-caminhoes-e-onibus-prepara-constellation-a-gas-e-mira-a-distribuicao-de-bebidas/142862/",
+    "fonte": "AutoData",
+    "montadora": "Geral",
+    "temas": [
+      "Geral"
+    ],
+    "destaque": "normal",
+    "data_coleta": "2026-12-16T01:59:56.013453"
+  },
+  {
+    "id": "a649f1afd8a8debb4e95330168042de9",
+    "titulo": "Conheça o DAF XF de 430 cv lançado na última Fenatran",
+    "link": "https://frotanews.com.br/daf-amplia-oferta-linha-xf-motorizacao-430-cv/",
+    "fonte": "Frota News",
+    "montadora": "DAF",
+    "temas": [
+      "Lançamentos"
+    ],
+    "destaque": "normal",
+    "data_coleta": "2026-12-16T01:59:57.261111"
+  },
+  {
+    "id": "56baf54ad2ee94da9907c934ea91ec27",
+    "titulo": "Transporte deve crescer 1,94% em 2027, mas cenário permanece incerto, aponta CNT",
+    "link": "https://frotanews.com.br/transporte-crescera-em-2027-mas-incertezas-persistem-aponta-cnt/",
+    "fonte": "Frota News",
+    "montadora": "MAN",
+    "temas": [
+      "Geral"
+    ],
+    "destaque": "normal",
+    "data_coleta": "2026-12-16T01:59:57.261122"
+  },
+  {
+    "id": "f4572a844878f26773c219ef42959cc5",
+    "titulo": "Medicar amplia sua transição de frota com 20 Mercedes-Benz eSprinter",
+    "link": "https://frotanews.com.br/noticias-mercedes-benz-medicar/",
+    "fonte": "Frota News",
+    "montadora": "Mercedes-Benz",
+    "temas": [
+      "Tecnologia"
+    ],
+    "destaque": "normal",
+    "data_coleta": "2026-12-16T01:59:57.261126"
+  },
+  {
+    "id": "02b7822da89a0c21ef3577af47947c53",
+    "titulo": "Foton amplia estoque de peças em Itajaí para 343 mil itens",
+    "link": "https://frotanews.com.br/noticias-foton-centro-de-distribuicao/",
+    "fonte": "Frota News",
+    "montadora": "Foton",
+    "temas": [
+      "Vendas",
+      "Tecnologia"
+    ],
+    "destaque": "vendas",
+    "data_coleta": "2026-12-16T01:59:57.261128"
+  },
+  {
+    "id": "431113ca291338a3717325e1bce997a1",
+    "titulo": "Uso de tags de pedágio cresce 123% com avanço do free flow, aponta CEO da MaxiFrota",
+    "link": "https://frotanews.com.br/numero-de-tags-de-pedagio-cresce-123-com-avanco-do-free-flow/",
+    "fonte": "Frota News",
+    "montadora": "Geral",
+    "temas": [
+      "Geral"
+    ],
+    "destaque": "normal",
+    "data_coleta": "2026-12-16T01:59:57.261131"
+  },
+  {
+    "id": "c28b6dd8f6e972744db5a8a8ab0a4aa7",
+    "titulo": "DAF aposta no XF de 430 cv para diversificar vendas - Agência Transporte Moderno",
+    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOaFRZX3FxUm1nMFMwOTIwOGpiWjF6N2VQM2FKWlBFRHRTQUNNSWdFTWc1b2Fzeko4d0RVeUg0eFZmMng4OUJSMFcxZDdfdjVydkZVVFlTUnB2SFZLc0tFQ1lSMFJBX29xZXItR2loYWZrM0VDOGNJejdXc0VOcUZBWWFqbWxWc3R4Q1hnZmx6bHBwTE85cDc5THVmcVg?oc=5",
+    "fonte": "Google News",
+    "montadora": "DAF",
+    "temas": [
+      "Vendas",
+      "Tecnologia"
+    ],
+    "destaque": "vendas",
+    "data_coleta": "2026-12-15T13:19:53+00:00"
+  },
+  {
+    "id": "9727d29fd9aa7e3b95090ec086c581e3",
+    "titulo": "Carros mais vendidos no Brasil em novembro - dia 23 - CAR.BLOG.BR",
+    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNbnlGNjN3dWM2RE54R04yTlZuYmsyMDZkbF9JSm01OU9vU2xadHZ0blBtTnZtX0JvMzdCM19RUWVRZWZIUTYxVFBwSjZzRHZCdF9tTDFDRFBVaUtaMlBEd2JpQlA0SktpVDh3SHVWdFIxOG9SRFc0THFLQlFBNzZLazgzR3ZmXzg?oc=5",
+    "fonte": "Google News",
+    "montadora": "Geral",
+    "temas": [
+      "Vendas",
+      "Tecnologia"
+    ],
+    "destaque": "vendas",
+    "data_coleta": "2026-11-23T08:00:00+00:00"
+  },
+  {
+    "id": "2a3666b66f87d61f9fa823aa7e200970",
+    "titulo": "Emplacamento de veículos soma 4,72 milhões, 2º melhor da história - TV Sim Brasil",
+    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNUlVkcDhYZFcxc1RJSGFrVU9Id08zMDFMNzg2b1BXMWNpNmVlQjFCcmlWdmo1Ujl1bFNGX1pwUGxnWE1LbnEzSm1TOHBud0tIYU1tbFozTFZQRC1FcGxGNU81bFZrZmJWcFRXckszMzZ6QnlWdk1yMjRUY2tYcnRRdE9EUm9NR3BjbVpxSUY4S1R1eXVJZXBYQVYzME1HaFl0OWQ2UktuRHBSc3J1dXh3dXRZZ0Y0MkE?oc=5",
+    "fonte": "Google News",
+    "montadora": "Geral",
+    "temas": [
+      "Vendas",
+      "Tecnologia"
+    ],
+    "destaque": "vendas",
+    "data_coleta": "2026-11-28T08:00:00+00:00"
+  },
+  {
+    "id": "3fac18b490ca5c11398f432bf75f1da4",
+    "titulo": "Emplacamentos de veículos superam 5,2 milhões de unidades até novembro - Grupo AMANHÃ",
+    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOU1lSaTlaRzYtaExhcl80a3lYUmszM0ZzU3lUbHJPR2xza0Vuc3l4Y3hsaHowcVM0MnNIeHJPRldkbG9YVW8yQXFmUnZvYjc2dmo1a1ZPWV9GMkpoa0t0RUcwRHVRd2VoVTg5cTRuMmNGOWQxYnFIX3Zxck9ERk1JZ0p5SHBXcVQzdmlzbzk0cmZKRkxBNUR3S1ZIbkJKaC1j?oc=5",
+    "fonte": "Google News",
+    "montadora": "MAN",
+    "temas": [
+      "Vendas"
+    ],
+    "destaque": "vendas",
+    "data_coleta": "2026-12-04T07:25:00+00:00"
+  },
+  {
+    "id": "280ef8b06e44602f23aadfc2b62a0bd4",
+    "titulo": "Greve de ônibus em BH ameaça vendas de Natal e preocupa comerciantes - Metrópoles",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOR21PbF9FYXBKTDRfNkZacGY5M1ViaTFSVXd3UW5pdFZTVmQxUlVzOW5FeFNUTU40VEt5N3dzS2k0NEdZUmM0UXhHa2s5R1F3Sm9LMlg4cjNTdXBwbk1PU0VROEN5Z1B6WS1wLU03RWJlY3ktN3lfX243YS1pTXFkZldzRFh1eXhXcUJzVFQydmpsUXJOc2Q5dExERmQ4UlBBWWhyUlZHbUtWcTB5?oc=5",
+    "fonte": "Google News",
+    "montadora": "Geral",
+    "temas": [
+      "Vendas",
+      "Tecnologia"
+    ],
+    "destaque": "vendas",
+    "data_coleta": "2026-12-15T16:56:00+00:00"
+  },
+  {
+    "id": "0dd6a39c4f0841705ca53a60482a8672",
+    "titulo": "Os 100 nomes de menino mais populares de 2026; veja ranking - SBT News",
+    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQWmVDaGtDUXplUTNMdFhwREVDNnozQUFiOWlFSWsxcTdGbjNyczBnT0F6M0VoMUhQSXlGUExlQ1V4eTVoXzhJeVVmWUtlRlpUb2liaHpfcXliOWhlY21yek96U25HNEdyaEdSSjNMT3JrY0EzblFWM0x0YmlQUjhPay1uS0tEeVJaWFlaYUFHZHQyX1dvM2U4U0xCSVlHOVFnUFE?oc=5",
+    "fonte": "Google News",
+    "montadora": "Geral",
+    "temas": [
+      "Vendas"
+    ],
+    "destaque": "vendas",
+    "data_coleta": "2026-12-14T09:00:00+00:00"
+  },
+  {
+    "id": "0a019ebcac3232226c8c4bdc1204c10c",
+    "titulo": "Volkswagen Tempest alcança 2 mil unidades vendidas - Revista Carro",
+    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNTXpmMkZtV1EtaHVabnlRX3RyTy1GamZoQnBraUl0X0NucnFOMjBnMXgyVDNMeU5NOWtrVnR1dEdfODJTQzg1c1dmYXkzeFBrY1lKNGJ1cFRUZ3NoWExhUVpfNnRvNnlqdVNjN1B2NktPbTlSdXUxOFRpWDU0WnBDS094aWE4UdIBiwFBVV95cUxNRW80MXgwanlYUldnRUZmY25FRkZkSExIcFgzXzhXX2Y3X3R1Y2RCYVNkdFh3aFV6d1d3aUlUaVpaNF9INng5Rk5QSWxkMmo1empES0VkTEJuUXhjOFFFc1luUHBrXzBUTXBoRGdablY4NVNXTmxUejNfdUVZbUl6RmgtWTI3MkRsc2ZJ?oc=5",
+    "fonte": "Google News",
+    "montadora": "Volkswagen",
+    "temas": [
+      "Vendas"
+    ],
+    "destaque": "vendas",
+    "data_coleta": "2026-11-27T11:54:49+00:00"
+  },
+  {
+    "id": "ab3de7ae47e047a3629c1579f4658d1c",
+    "titulo": "Carros mais vendidos: top 4 tem 3 carros da Volkswagen em novembro - UOL",
+    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOSlRvVDRIaWE3aF85TmNqN3hzOFFhTFRzTG9sanJObHptMWpkWnYwQ3FsRFRBd09VbGc0dzdCOU00N29PQlc2UFhRY3ZsSFN6aHRDbVRDOF9qY0NiaEUxTWNYVHplczA2Y19xYWxTb1ZrTnZrRmFPSTloSGtpVUhjUU5EdGE4N3hLMTBhY2Y0SG51VVdlaDVhLXBUZGVKWms2LTNpNEx5SElhSW5vUzY2bFVMTDlGY2R0LUVsX2w5OVhLTDFJb3dYbTJUSENhU2s?oc=5",
+    "fonte": "Google News",
+    "montadora": "Volkswagen",
+    "temas": [
+      "Vendas"
+    ],
+    "destaque": "vendas",
+    "data_coleta": "2026-12-01T08:00:00+00:00"
+  },
+  {
+    "id": "31728cf2647dff7be2d9f595ce75b6b6",
+    "titulo": "BYD apresenta caminhão elétrico de 1.000 cv, bateria com garantia de 1,2 milhão de km e avança no Brasil - O Petróleo",
+    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPeHQwMkpmZ1daQUpiWXl6cVNGLW1hMl9sNGZreXR4WjluY1pZQTFzdExpQ1d6ZG9EVV80SnFtYmJRYk5wcmpDZ3RRZDAydkllOUhYRC1JU0FOWF9rSW9WdDdTQ3F5b2FGOEpnUWZDNVBRSFNjWHhEdG9DVHFCRHVOSWhiV3Bmb3ZsUURIMWgtUGRGQTJMSkE1V2dORVNkUXBSMWJQTUxZcllVNS1aNFJUOVl0aXB3bURlbTZQd3JBNjJ3Z0lMUXln?oc=5",
+    "fonte": "Google News",
+    "montadora": "Geral",
+    "temas": [
+      "Vendas",
+      "Elétricos",
+      "Tecnologia"
+    ],
+    "destaque": "ambos",
+    "data_coleta": "2026-12-13T14:44:51+00:00"
+  },
+  {
+    "id": "ba6cc18370fd34f782105462dc46b481",
+    "titulo": "Caminhoneiro ganha Scania V8 de quase R$ 1 milhão após 14 anos de empresa - UOL",
+    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxObDhzNFhLaDV4OHB1ZlNXYkd1ejJqdWZnYy1iaE9SMUVmR2VhS2NPd1ZNbGtad1NxTTRKVlNwN01nQ2hpZVprZU0tcF9lcXVoT3N6cWZUYUYzMWVSaFlwOTQyTFY1UHFWTkNnbjZ5RldDOHZJN1dYVVR0UWtnRW9uVkxZVlF6VGF5NElQS2pmR1M0TlpTay0yV2RVNTVySGVWWndaUzdzeXZHWG1GZEpPXzhUaHpfWG4tYmphbGttV3RGT2ZaNDdmZGktdw?oc=5",
+    "fonte": "Google News",
+    "montadora": "Scania",
+    "temas": [
+      "Vendas",
+      "Tecnologia"
+    ],
+    "destaque": "vendas",
+    "data_coleta": "2026-12-10T22:39:25+00:00"
+  },
+  {
     "id": "1275fc0b255a55177946ea8197d8a467",
     "titulo": "VW Caminhões e Ônibus busca ganhar participação em mercado ainda desaquecido",
     "link": "https://www.autodata.com.br/noticias/2026/12/14/vw-caminhoes-e-onibus-busca-ganhar-participacao-em-mercado-ainda-desaquecido/142830/",

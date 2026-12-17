@@ -1,5 +1,115 @@
 [
   {
+    "id": "be9cf44aa945ef95c42accaa6c163474",
+    "titulo": "Mercedes-Benz vende 20 vans elétricas para frota de ambulâncias da Medicar",
+    "link": "https://automotivebusiness.com.br/negocios/mercedes-benz-vende-20-vans-eletricas-para-medicar",
+    "fonte": "Automotive Business",
+    "montadora": "Mercedes-Benz",
+    "temas": [
+      "Tecnologia"
+    ],
+    "destaque": "normal",
+    "data_coleta": "2026-12-17T23:46:25.817484"
+  },
+  {
+    "id": "bb9ff2e8ad08cfacb0c71b1d0bf131de",
+    "titulo": "vendasEmplacamentos crescem 5% na primeira quinzena de dezembro17/12/2026",
+    "link": "https://automotivebusiness.com.br/noticias/emplacamentos-crescem-5-na-primeira-quinzena-de-dezembro",
+    "fonte": "Automotive Business",
+    "montadora": "Geral",
+    "temas": [
+      "Vendas"
+    ],
+    "destaque": "vendas",
+    "data_coleta": "2026-12-17T23:46:25.817525"
+  },
+  {
+    "id": "44e5fa26f1efe165374b167fd274d6fa",
+    "titulo": "ambulânciasMercedes-Benz vende 20 vans elétricas para frota de ambulâncias da Medicar17/12/2026",
+    "link": "https://automotivebusiness.com.br/noticias/mercedes-benz-vende-20-vans-eletricas-para-medicar",
+    "fonte": "Automotive Business",
+    "montadora": "Mercedes-Benz",
+    "temas": [
+      "Tecnologia"
+    ],
+    "destaque": "normal",
+    "data_coleta": "2026-12-17T23:46:25.817528"
+  },
+  {
+    "id": "a2c525124368d79468cc41b8f11bfda5",
+    "titulo": "vendasEmplacamentos crescem 5% na primeira quinzena de dezembro17 dez 2026",
+    "link": "https://automotivebusiness.com.br/noticias/emplacamentos-crescem-5-na-primeira-quinzena-de-dezembro",
+    "fonte": "Automotive Business",
+    "montadora": "Geral",
+    "temas": [
+      "Vendas"
+    ],
+    "destaque": "vendas",
+    "data_coleta": "2026-12-17T23:46:25.817536"
+  },
+  {
+    "id": "dfc69f32596902a434edcaf1fbd2b595",
+    "titulo": "ambulânciasMercedes-Benz vende 20 vans elétricas para frota de ambulâncias da Medicar17 dez 2026",
+    "link": "https://automotivebusiness.com.br/noticias/mercedes-benz-vende-20-vans-eletricas-para-medicar",
+    "fonte": "Automotive Business",
+    "montadora": "Mercedes-Benz",
+    "temas": [
+      "Tecnologia"
+    ],
+    "destaque": "normal",
+    "data_coleta": "2026-12-17T23:46:25.817539"
+  },
+  {
+    "id": "df604e6155ac2f87d1898da035722087",
+    "titulo": "vendasJetour chega a 10 mil veículos emplacados no Brasil17 dez 2026",
+    "link": "https://automotivebusiness.com.br/noticias/jetour-chega-a-10-mil-veiculos-emplacados-no-brasil",
+    "fonte": "Automotive Business",
+    "montadora": "Geral",
+    "temas": [
+      "Vendas"
+    ],
+    "destaque": "vendas",
+    "data_coleta": "2026-12-17T23:46:25.817542"
+  },
+  {
+    "id": "1cace19f924991f72c2e8f2f504007a8",
+    "titulo": "São Paulo recebe 120 ônibus elétricos e frota chega a 2.219 unidades",
+    "link": "https://frotanews.com.br/sao-paulo-120-onibus-eletricos-frota/",
+    "fonte": "Frota News",
+    "montadora": "Geral",
+    "temas": [
+      "Vendas",
+      "Elétricos"
+    ],
+    "destaque": "ambos",
+    "data_coleta": "2026-12-17T23:46:29.767649"
+  },
+  {
+    "id": "957b842fbe479ba95ee30e8559d2bb33",
+    "titulo": "Carros chineses superam HB20 e Onix em vendas no Brasil - Tribuna do Paraná",
+    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQVjJPTkdIOTczZVpMS0szcnBLakNIYnBxN0Nna3BMNWpUaU0zemExeXVDOHJrQ0prakRfTGFXY2RDaXBlT21vOG5oVDJTZkZ4UWx5QnJLcXZqTXhXREE0V0ZnSlQ5YzBvZ1FZWURwdEV6cThSVFNnUzd6X2M4Rzg1T0tROVJVWWJpSF9nb043QnplNk8zSEdVODNzQ19laWV3YTI1UWpLeVJWQlhwRUg0YWNpVS1PSE5PMXhjWFFKY9IBxAFBVV95cUxQX2dmQzF5XzdRWF9EM3AxV2J6YjJqVXpNTmlVelFqZGpGQ3F5YUx5WFVBQXg1YlBZR2NoYVBPamFIakx1aVE0R1RFTTAyNVh5RjZ1emdOenAzaXdpaTJ6eng3T3VUV0VwQW1FRjVxQWM3blBtR3VhN2RkbVE0VzNqcXA5Y0c5S1NnYklWR0hKRnNXUGFLWkhLNy1WTVctTWNIaTJLSDlqNnRQU0R2aTIzZ2ZFTFlRZGFTY1loeFBybUNHbTgx?oc=5",
+    "fonte": "Google News",
+    "montadora": "Geral",
+    "temas": [
+      "Vendas"
+    ],
+    "destaque": "vendas",
+    "data_coleta": "2026-12-05T08:00:00+00:00"
+  },
+  {
+    "id": "7b98267e986d6213c7020fe5859c430d",
+    "titulo": "Mercedes-Benz chega a 400 mil motores exportados pela fábrica de São Bernardo - Frota&amp;Cia",
+    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1FeG93MkZTUHdybjJiZUl2bEhybmlEMUNXeXA1UGRTVTd4THVnNlJjVzh5SF9veW03UFFoM09fdTh4VWtZM2wtZFo3U0NXeTk1WXdsc183dWs2NFBYVXFsYVBiTUFiTDV1enFhT2FTUTdCc21yVWFDRHYySHI?oc=5",
+    "fonte": "Google News",
+    "montadora": "Mercedes-Benz",
+    "temas": [
+      "Vendas",
+      "Tecnologia"
+    ],
+    "destaque": "vendas",
+    "data_coleta": "2026-12-07T08:00:00+00:00"
+  },
+  {
     "id": "26bf3bafae3caa8455fec895cfc7f4c5",
     "titulo": "DAF apresenta Torre de Controle reduzir paradas de caminhões",
     "link": "https://frotanews.com.br/daf-torre-de-controle-manutencao-caminhoes/",

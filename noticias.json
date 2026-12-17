@@ -1,5 +1,66 @@
 [
   {
+    "id": "51fb0451f95ec8fcfd415fe8e7a2d685",
+    "titulo": "Veículos vendidos no Brasil terão selo de nacional ou importado",
+    "link": "https://www.autodata.com.br/noticias/2026/12/17/veiculos-vendidos-no-brasil-terao-selo-de-nacional-ou-importado/143082/",
+    "fonte": "AutoData",
+    "montadora": "Geral",
+    "temas": [
+      "Vendas"
+    ],
+    "destaque": "vendas",
+    "data_coleta": "2026-12-17T15:39:49.871541"
+  },
+  {
+    "id": "3ec8393d8c56c79623b0c5445f972d8a",
+    "titulo": "Por que o Volvo FM 8&#215;2 eleva o padrão tecnológico dos caminhões bitrucks",
+    "link": "https://www.autodata.com.br/mobility/2026/12/17/por-que-o-volvo-fm-8x2-eleva-o-padrao-tecnologico-dos-caminhoes-bitrucks/142968/",
+    "fonte": "AutoData",
+    "montadora": "Volvo",
+    "temas": [
+      "Geral"
+    ],
+    "destaque": "normal",
+    "data_coleta": "2026-12-17T15:39:49.871556"
+  },
+  {
+    "id": "98c78c2a2eccce9e77e40218ea64ef09",
+    "titulo": "Frota brasileira é mais nova que a de países europeus, mas caminhões de autônomos têm 24 anos",
+    "link": "https://frotanews.com.br/idade-media-frota-caminhoes-brasil-europa-autonomos/",
+    "fonte": "Frota News",
+    "montadora": "Geral",
+    "temas": [
+      "Geral"
+    ],
+    "destaque": "normal",
+    "data_coleta": "2026-12-17T15:39:51.271934"
+  },
+  {
+    "id": "f596a3c8f0ab4fbbe2192ef620d360b6",
+    "titulo": "Corteco apresenta novos retentores para motos Dafra e Shineray",
+    "link": "https://www.balcaoautomotivo.com/2026/12/17/corteco-apresenta-novos-retentores-para-motos-dafra-e-shineray/",
+    "fonte": "Balcão Automotivo",
+    "montadora": "DAF",
+    "temas": [
+      "Lançamentos"
+    ],
+    "destaque": "normal",
+    "data_coleta": "2026-12-17T15:39:57.468035"
+  },
+  {
+    "id": "03f77a91c22f793280fdc37927deb8c2",
+    "titulo": "Eletrificados são quase 70% das vendas na Itália; BYD dispara - Motor1.com Brasil",
+    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBjU2F2VndtalJXR052a3p0aVozaC1FclZ5ZWc0ZTFyQzg4dl9IYk1MVno3Y2ZrVF9hNmxtZk5VVlJIdlVQQzMzUEdxdTctSVc1ZHlVTl9rcTExMGpTYU55MzF5YkQ3dU5JUVRCR3lVa3VscG1icEtjVmFpTmQ?oc=5",
+    "fonte": "Google News",
+    "montadora": "Geral",
+    "temas": [
+      "Vendas",
+      "Tecnologia"
+    ],
+    "destaque": "vendas",
+    "data_coleta": "2026-11-23T08:00:00+00:00"
+  },
+  {
     "id": "f731ba6c5dd3fb21ada0d7003884097a",
     "titulo": "2.Dono de Volvo EX30 ganha ‘salário’ para compensar falta de recarga",
     "link": "https://www.estadao.com.br/jornal-do-carro/servicos-automotivos/dono-de-volvo-ex30-ganha-salario-para-compensar-falta-de-recarga/",

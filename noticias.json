@@ -1,5 +1,78 @@
 [
   {
+    "id": "90a462d0928992a2a593e25a5181786e",
+    "titulo": "Mercedes-Benz vende 30 unidades da eSprinter à Braspress",
+    "link": "https://automotivebusiness.com.br/negocios/mercedes-benz-vende-30-unidades-da-esprinter-a-braspress",
+    "fonte": "Automotive Business",
+    "montadora": "Mercedes-Benz",
+    "temas": [
+      "Vendas"
+    ],
+    "destaque": "vendas",
+    "data_coleta": "2026-12-18T16:38:13.788453"
+  },
+  {
+    "id": "beb4f35f24ef1c4a608b42282a177225",
+    "titulo": "entregasMercedes-Benz vende 30 unidades da eSprinter à Braspress18/12/2026",
+    "link": "https://automotivebusiness.com.br/noticias/mercedes-benz-vende-30-unidades-da-esprinter-a-braspress",
+    "fonte": "Automotive Business",
+    "montadora": "Mercedes-Benz",
+    "temas": [
+      "Vendas"
+    ],
+    "destaque": "vendas",
+    "data_coleta": "2026-12-18T16:38:13.788475"
+  },
+  {
+    "id": "44098aee648549356348b05d3d5eef56",
+    "titulo": "entregasMercedes-Benz vende 30 unidades da eSprinter à Braspress18 dez 2026",
+    "link": "https://automotivebusiness.com.br/noticias/mercedes-benz-vende-30-unidades-da-esprinter-a-braspress",
+    "fonte": "Automotive Business",
+    "montadora": "Mercedes-Benz",
+    "temas": [
+      "Vendas"
+    ],
+    "destaque": "vendas",
+    "data_coleta": "2026-12-18T16:38:13.788481"
+  },
+  {
+    "id": "984c370250564e4b9bb58888c004e6e9",
+    "titulo": "DAF apresenta Torre de Controle para reduzir paradas de caminhões",
+    "link": "https://frotanews.com.br/daf-torre-de-controle-manutencao-caminhoes/",
+    "fonte": "Frota News",
+    "montadora": "DAF",
+    "temas": [
+      "Geral"
+    ],
+    "destaque": "normal",
+    "data_coleta": "2026-12-18T16:38:17.704807"
+  },
+  {
+    "id": "3f231dd5eb127c7edc53f81e6e9b5b56",
+    "titulo": "Biometano: Copersucar leva 870 mil t de açúcar a Santos com caminhões Scania - Perfil Brasil",
+    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPb3FBY0tkTWNhMTFvQW1Hd3ZINl8ydnRPMVFKYlY0Y3FJSktLM0wxS2Y0Q2d4WTJVNXFrTUIwV1ZoSUowOHRIa3h6a3hlbnFLeUpKVy1JQUtjbFhZWlZNb0h0MDFxa2ZqbFpWX0hhRnZnSHVHQWJzd2dVc1dscFhIR3dCLUxOSWxEYUZ6ak5ndTFhUHkyblI1b2xrUC1fSDA?oc=5",
+    "fonte": "Google News",
+    "montadora": "Scania",
+    "temas": [
+      "Vendas",
+      "Tecnologia"
+    ],
+    "destaque": "vendas",
+    "data_coleta": "2026-11-29T08:00:00+00:00"
+  },
+  {
+    "id": "2b54226f79a22fd662751d46eec04bcb",
+    "titulo": "Na contramão do mercado, Transportadora Sulista investe mais de R$ 10 milhões em frota - Revista Caminhoneiro",
+    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQR0xjOGQtekQ0NEk1ZWZhR1ZLTHY5aTFOVHJxZXVmZTcwX2I4a2Z2S3FfN2RMV050RS1TbDdvdS13SEw2SDFTQjhsTFdPcEhYZkthZkNzQjBkR0pqcHFDLTBYb25ld211c0VJSVhSdi14YWZJMTFtenNES3diX3FWUV8tVjFPNDZ0X0w0N25EM1hOSmpxLV9CbW1iRkNfdXJ2SEV5bW1qMzRsZ3d2eTRabk81cTVlVWJtakVhN1E1bmU?oc=5",
+    "fonte": "Google News",
+    "montadora": "Geral",
+    "temas": [
+      "Vendas"
+    ],
+    "destaque": "vendas",
+    "data_coleta": "2026-12-16T21:23:00+00:00"
+  },
+  {
     "id": "857ef62476af8e5237b0b02a82385008",
     "titulo": "50 carros mais vendidos em dezembro de 2026 até o dia 15 - Webmotors",
     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNTGRmdnZxZncybzFoQnJicUdmRFVIZExhRUlRWDYxYXA2S0o3aGUzWEVON1ptelk2VEtlRlVtMkhmY1JfTXgyNnQ5ZVRhX19sb2NHZ3JiaHF2eVctMFhkUk5mOGhXYjZvZzYwZ3RUOEJLZHZzS183M21FcWFETWNvd19EM3ZCdEgzRE5UdDJubFcwZlB6ZkRncV8zdks?oc=5",

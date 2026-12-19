@@ -1,5 +1,30 @@
 [
   {
+    "id": "3f317e8110170ce6f1e7b33e79568b54",
+    "titulo": "Entrevista: Unidas Pesados aposta no crescimento da terceirização de frotas em 2027",
+    "link": "https://frotanews.com.br/unidas-terceirizacao-frotas-pesadas-telemetria/",
+    "fonte": "Frota News",
+    "montadora": "Geral",
+    "temas": [
+      "Geral"
+    ],
+    "destaque": "normal",
+    "data_coleta": "2026-12-19T16:40:51.494811"
+  },
+  {
+    "id": "cbed6336a5084a864171d991bcb68029",
+    "titulo": "2.BYD leva caminhão elétrico ao transporte pesado e amplia opções para frotas",
+    "link": "https://www.estadao.com.br/jornal-do-carro/studio/byd-leva-caminhao-eletrico-ao-transporte-pesado-e-amplia-opcoes-para-frotas/",
+    "fonte": "Estradão",
+    "montadora": "Geral",
+    "temas": [
+      "Elétricos",
+      "Tecnologia"
+    ],
+    "destaque": "eletrico",
+    "data_coleta": "2026-12-19T16:40:53.229787"
+  },
+  {
     "id": "3cc670683f8397498bfa73daecf5ed69",
     "titulo": "Empresa gaúcha compra 80 caminhões movidos a gordura bovina ou óleo de sojaCaminhões Volvo FH 500 rodam com 100% de biodiesel, combustível sustentável que pode ser feito de gordura animal ou vegetal",
     "link": "https://www.estadao.com.br/jornal-do-carro/empresa-gaucha-compra-80-caminhoes-movidos-a-gordura-bovina-ou-oleo-de-soja/",

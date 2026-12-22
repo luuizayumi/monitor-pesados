@@ -1,5 +1,44 @@
 [
   {
+    "id": "2234d0e2380bd99463bd32fb8af3376d",
+    "titulo": "Caminhoneiro ganha R$ 500 mil em reality e compra Volvo FH para trabalhar por conta própriaGoiano com mais de 30 anos de estrada venceu competição com mais de 40 mil inscritos e investiu o prêmio em um caminhão e um rodotrem",
+    "link": "https://www.estadao.com.br/jornal-do-carro/estradao/caminhoneiro-ganha-r-500-mil-em-reality-e-compra-volvo-fh-para-trabalhar-por-conta-propria/",
+    "fonte": "Estradão",
+    "montadora": "Volvo",
+    "temas": [
+      "Vendas",
+      "Tecnologia"
+    ],
+    "destaque": "vendas",
+    "data_coleta": "2026-12-22T15:37:53.310771"
+  },
+  {
+    "id": "005333c29c74b970d861b821ea4b2a8f",
+    "titulo": "Que caminhoneiro autônomo tem R$ 450 mil para dar de entrada? - Transporte Moderno",
+    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOWHBCenNVdm5OWUJOc01fWEVnUFkwTmZBUllycHYtTklob0R4YW5KNk5wbEw4TmdhUkNrS0xqUGFIalZ2SmxoRW1GSkswZGVpSW96RVlhTVltaG90T3dtUTItb25MT0lrSkNGZTEyeWY0dlZFTXZpb0p3WTJ0bVI1ckN4VnZVWFZHSHFocjdzMllUemJBelpHOGE5V2oxNnhiMjNYLVZZZw?oc=5",
+    "fonte": "Google News",
+    "montadora": "Geral",
+    "temas": [
+      "Vendas"
+    ],
+    "destaque": "vendas",
+    "data_coleta": "2026-12-18T15:44:24+00:00"
+  },
+  {
+    "id": "814b0aee0de91339bda535a808fbbf76",
+    "titulo": "Carros mais vendidos em novembro: um novo líder - dia 27 - CAR.BLOG.BR",
+    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQcGI5ZG1DN0hUMTc4X2l6YS05TGV6LTA3T0xKXzBGS0RFS2xrWDJSUllWQ0FZZDFWVXI0ajE4QXphRWdaeGNsSkVRS2xpc1NOQmRLS2VfWnlOVUptd0xBZFFMbkxWWWJKdngwVHBQTFJkRmlib2tJM1liZkJkUHlUVGEybGd5Ulk?oc=5",
+    "fonte": "Google News",
+    "montadora": "Geral",
+    "temas": [
+      "Vendas",
+      "Lançamentos",
+      "Tecnologia"
+    ],
+    "destaque": "vendas",
+    "data_coleta": "2026-11-27T08:00:00+00:00"
+  },
+  {
     "id": "1317a6c0b94db8857aad03deceee8546",
     "titulo": "Carros mais vendidos no Brasil em novembro - dia 26 - CAR.BLOG.BR",
     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQQUd5RTBvb1h5d3ZGbzFpLTljbVJhci1HV1MwemtaSVBpcURMdFdCRmZrbmVNQkpSRng1b3o4T3FXejZmaF96R0VaU1lxczlwcC05dFF2RVVoMEVvRTBZejYtV1VtMlR6TVQ5LUZnNFMxYUFqUGltM1VMUG9HWWxXejJtckJpckE?oc=5",

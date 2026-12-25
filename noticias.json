@@ -1,5 +1,109 @@
 [
   {
+    "id": "fda847286494588705915a025fa6995b",
+    "titulo": "5.Caminhões 6x2: Scania 460 R Super e Volvo FH 460, veja o que eles entregam",
+    "link": "https://www.estadao.com.br/jornal-do-carro/estradao/caminhoes-6x2-scania-460-r-super-e-volvo-fh-460-veja-o-que-eles-entregam/",
+    "fonte": "Estradão",
+    "montadora": "Scania",
+    "temas": [
+      "Tecnologia"
+    ],
+    "destaque": "normal",
+    "data_coleta": "2026-12-25T01:35:21.084111"
+  },
+  {
+    "id": "74af803854424bae8eac3e8912e71647",
+    "titulo": "Venda de veículos novos no Brasil volta a superar 3 milhões de unidades após 12 anos - O Otimista",
+    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNWm4tWjJwdjVBck5TQ0JRTkhWY3BnRENuOFBsX2FKRFE2aUROWm1PNHFOTXNZTWNwWVVBZk5wcVRMNGVOWkRhbG1kMXhYb3hFU0w4TXlwNkhBX0x6cnFqU1l3Q1Z0c1RVcVQ0QVY5TUlRb3ZiVVZVYVZ2R01IckxVenJuQThRYU9ibTlQczZ6eFJYNTF5Y0NHQ0lqYXM3UV9mWXZENFBWOWEzTlJXcm5FMnY0akIxNnIxVnc?oc=5",
+    "fonte": "Google News",
+    "montadora": "Geral",
+    "temas": [
+      "Vendas",
+      "Lançamentos"
+    ],
+    "destaque": "vendas",
+    "data_coleta": "2026-12-24T05:48:45+00:00"
+  },
+  {
+    "id": "2c60d72e140d98743d6f43da653893f8",
+    "titulo": "Brasil supera 3 milhões de veículos vendidos em 2026 após 12 anos - Rádio Itatiaia",
+    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOdk0zbDgtaUhOT08zSmVxWDJ5WXIxUkdHbFV3QkVmNVhxbC1saGFJSkU2MU5idGxzNlliUmZkbzA4eXM2ODZsMU9RZjBFOGl3aFV3cHdRQXRIM1ZkQmFjOXRRRlZTOGJ0WnRIXzE4UlRiZGVhRWhPSkltQXh5dmRHRkIwX1Q2MkdETlV1eXV5NW5GRUNiREEzZmRmS3E4djA0?oc=5",
+    "fonte": "Google News",
+    "montadora": "Geral",
+    "temas": [
+      "Vendas",
+      "Tecnologia"
+    ],
+    "destaque": "vendas",
+    "data_coleta": "2026-12-24T10:12:03+00:00"
+  },
+  {
+    "id": "ef8c5bde22f76e820f17701cb890d7e2",
+    "titulo": "Crescimento do Setor Automotivo: Brasil Atinge 3 Milhões de Veículos - Portal Hortolândia",
+    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOVUxCbG01VmFqN0tjNms3S0RLdlhUbFBGTDJaV0V1YzNUUnVPSjVzcjZrYjUtSnFVQjRkYzZfa0xpZDB2ZVlmRlZLdVF5dUczVHpHdm8wREpWVExiWldIeDY4UjhWaUxhOWt6ZGVRSlRlekowaDJMWUFIalAxSUFRR2FyT2dGYjhieDI0YVBLUER2MGFtbTNwVXdNRzVaU05YLVl2S0g1ZUpHb29LUU1wY3JYdXExeUR3SFVtZG9vM0FjbWVHWEE?oc=5",
+    "fonte": "Google News",
+    "montadora": "Geral",
+    "temas": [
+      "Vendas",
+      "Tecnologia"
+    ],
+    "destaque": "vendas",
+    "data_coleta": "2026-12-24T16:00:30+00:00"
+  },
+  {
+    "id": "366ee68bb1fa2fbd898844bc1b292f4e",
+    "titulo": "50 carros mais vendidos em dezembro de 2026 – até o dia 22 - Webmotors",
+    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOUDRxYW4wOEF5VWFNZVZKaGpZTDhIQ1B3bm1SeVowQTJ6MzlxNFlLZnBXVnNoTUx4Y2thb3hYYTl0T3hwaktJVTB1cVNXTFJsSnNDSUNFMTBwTVk0WEtuS1p0bHktUFpjTFNFQ2R5M0RMZF9QZENqaGJiVzBLRDZ3bGFXanQ0b3J5a1hHN1V3?oc=5",
+    "fonte": "Google News",
+    "montadora": "Geral",
+    "temas": [
+      "Vendas",
+      "Tecnologia"
+    ],
+    "destaque": "vendas",
+    "data_coleta": "2026-12-23T10:11:18+00:00"
+  },
+  {
+    "id": "b7f660c57130e440ae3d1f5a4e2d6cf5",
+    "titulo": "Venda de veículos novos no Brasil volta a superar 3 milhões de unidades após 12 anos - Jornal de Brasília",
+    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNaDhQQmFDQzlMLU9pYzVuX01wN0RqcjJoU0ZBZ3hvZW1rcHQ4ckxGTTJIUVBOeW40cnVHakNuYm9CT3k1dU9DRTRmUlZxcGNGazFHYXlfMmFMbXFfX2VkQnBpakRxbk9kcVJyaUpGZ2N3M3puT2g5Vlo3ZkszLWtyUjQzdHFBTFB3VmROd0Foem9hamYtc0thMHdGbERXbEVaR1paQU56YlJlWEdrczEzVjBWbkt0TU1CQjBpWEl0clZ2aFJkTm1CUnRGRERMa2dR?oc=5",
+    "fonte": "Google News",
+    "montadora": "Geral",
+    "temas": [
+      "Vendas",
+      "Lançamentos",
+      "Tecnologia"
+    ],
+    "destaque": "vendas",
+    "data_coleta": "2026-12-23T12:44:59+00:00"
+  },
+  {
+    "id": "f2c9a59de238efd6630be91c72474f98",
+    "titulo": "Financiamento de caminhões e ônibus supera 207 mil unidades em 2026, aponta ANEF - Transporte Mundial",
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxORHhNS1kzU0E2MjNIbTRtaU1ZUGZEU2tEZEdsU25YR1ZlUE1JanV3N2NSUFdrNVI0OFpIT3BGOHhsQ3RJZ1VyQjVLRkxqcndMWHVvSTZOSmpodWRVQlE2ZGloM1ZTTHFTQ2JVU3RadmVXVkNudC05Vk8ycFJJZ19za1czcDNCNVBVZlNsdUo0eThxY0Q3S1VvZXU5RDZrUnAyTU9kRUZVTzFfUkVSM1hZenl6dw?oc=5",
+    "fonte": "Google News",
+    "montadora": "Geral",
+    "temas": [
+      "Vendas",
+      "Tecnologia"
+    ],
+    "destaque": "vendas",
+    "data_coleta": "2026-12-24T12:37:32+00:00"
+  },
+  {
+    "id": "75ced271473e0668bb98caef85aec2dc",
+    "titulo": "Brasil passa de 3 milhões de carros vendidos em 2026, mas indústria local alerta - Auto+ TV",
+    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPZkNsczJveDlqOThlV2FvZ2wtZGYzeUN4emdNZVhveFJHSURxV3d1SHFlUkJlR3FHTFp5ckJMeHpacGFacEFkSHdPWmJYU3FMa1hJRGpaYWJGdm02VHdibjRxN2c0VmM3WFVqazVOd0ZhZ0RLTWNIaEpFSmJoWS1HVFlmT2ZaWk5aeHNFTWZTdE1rU1FRQkh2MkwtSlQ5Q3NwNlE?oc=5",
+    "fonte": "Google News",
+    "montadora": "Geral",
+    "temas": [
+      "Vendas",
+      "Tecnologia"
+    ],
+    "destaque": "vendas",
+    "data_coleta": "2026-12-24T16:01:00+00:00"
+  },
+  {
     "id": "c994faf9c6c4dfe91574b4e683eda4da",
     "titulo": "Sem incentivo do Move Brasil, vendas de caminhões caem 7,43% em novembro - Agência Transporte Moderno",
     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQWUNxd3ZTNmhzbnRmSUFFb1R6SjktdHNMckR1dEg4LUxSTXctUE1kQWVOTFItTWhFWGM5YllsMWt5UEl1dVV4WWxhREJQRG9aZUxFclVPeVhic3BiSjZVNFRZbEt1QUZCUWFiY2pIWG5WaTRpdzRsUzZUWjU0SGJOUXZ6QXFZS3BMVWMyWWJrVVo4TnNCQ0I0Z2J2MjlJcDg0UUhBZzh4SG5DaWtYcUFtQndTNks?oc=5",

@@ -1,5 +1,29 @@
 [
   {
+    "id": "3209217f13fee5b3694d8e7adb1f23a8",
+    "titulo": "5.Renault mostra perua Talisman",
+    "link": "https://www.estadao.com.br/jornal-do-carro/renault-mostra-perua-talisman/",
+    "fonte": "Estradão",
+    "montadora": "MAN",
+    "temas": [
+      "Geral"
+    ],
+    "destaque": "normal",
+    "data_coleta": "2026-12-25T16:19:25.448137"
+  },
+  {
+    "id": "f17b51dc068da0dc52df1d886479bb46",
+    "titulo": "Brasil emplaca mais de 3 milhões de veículos em 2026; resultado não era alcançado desde 2014 - Conexão Tocantins",
+    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQaS1WU1ZGYXdLTE92SFIxRnpodmNLSmdmeGZJR1Bjenl4aVNLdldZLVUzd2FLMkhsZXU3ejBxVTVPSWkzbWRNY2NtODVEZGVXekw2Q0FjenRyakd6dGpCaEo1Wnk4WGEwbzRWSlluLUgxcHdpRHRVSFFOaEEzdXdZUmpSR0xVWjVIeXVVQjZKaDRyS1J3bHZzbU4zU2VWSkZZZE9yS05YMVlCNjY5bjVTTkkzek51ZVF1M1hITFBVMTFlWWRlYkE?oc=5",
+    "fonte": "Google News",
+    "montadora": "Geral",
+    "temas": [
+      "Vendas"
+    ],
+    "destaque": "vendas",
+    "data_coleta": "2026-12-25T02:08:00+00:00"
+  },
+  {
     "id": "ac1c64ff68f2ed048b30cdca4380dd2d",
     "titulo": "Vendas de caminhões e ônibus pisam no freio em novembro - Portal ABC do ABC",
     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5nSVVkZi1PMTFMR1BtY1Q1NVdwdnMtOGFGZ1BmVHhFOUFmRVFYWTk0dlJUbWxtM2VCZUVodlkzTXRyVVUzYU5qTE03aW93VkRtNW5kaTVuRWR0SGJLbm9vUGNaLWFJNW1hblc0c0pITHhGWnd4b2c?oc=5",

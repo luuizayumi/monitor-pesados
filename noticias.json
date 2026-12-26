@@ -1,5 +1,42 @@
 [
   {
+    "id": "65d7a1962a5758eca5c86793adb01f81",
+    "titulo": "Caminhoneiro ganha R$ 500 mil em reality e compra Volvo FH para trabalhar por conta própria",
+    "link": "https://www.estadao.com.br/jornal-do-carro/estradao/caminhoneiro-ganha-r-500-mil-em-reality-e-compra-volvo-fh-para-trabalhar-por-conta-propria/",
+    "fonte": "Estradão",
+    "montadora": "Volvo",
+    "temas": [
+      "Vendas",
+      "Tecnologia"
+    ],
+    "destaque": "vendas",
+    "data_coleta": "2026-12-26T15:07:17.082212"
+  },
+  {
+    "id": "35b12abb1cdfaa1198ce1d23924b9b23",
+    "titulo": "Heineken perde participação de mercado no Brasil em 2026 - O GLOBO",
+    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNLXRsUnpJd19hNGJ1Y2NsS3ZfTWFOYTRjUWpYQmtGeFlNTldTMk1iMGtIYW9xMkpKQkNxUVdBcnN3OThqU2hoMDRFMHBsdWRROWJrLWRFdU9ybGIxMjMxeVRpbVRDSHB2RXFlWmlVQ0RLa0J2TDBNQkdCMGVEc3VBZXBKNWRFci1lUE8zSTNfZnNQX3Y2Ym1TaExzMllFcGZCOENaUWZST3JyOE9GLW9BWFB3VGhOeVNodnVB0gHKAUFVX3lxTE9WWkt4OWpwS2haaXAwY0dPQmpEbkhzd1pLSHAzeXV3dzVYcjE4LVZpTjZJam43Z0NRUUpMLWhKMmh0TjFTUkxheEVqOTJPalduNThoZVc1VDhoT1BsVE9MSEdkbXVBaDNEckhFTFNES0hxM0pPaFdzZzFQZFJQaEZFZWROazN5bldJcUFNREpYdGhFYXlYQWdmcWRuY2szOU9UTnlGM1phekRWX2x6a0g3dGZGaFRYdHBMZXIxYnlXVGVGLVdneU8wdlE?oc=5",
+    "fonte": "Google News",
+    "montadora": "Geral",
+    "temas": [
+      "Geral"
+    ],
+    "destaque": "normal",
+    "data_coleta": "2026-12-20T11:40:00+00:00"
+  },
+  {
+    "id": "572a0a12339ba4546a416a96b63d79a4",
+    "titulo": "BYD Dolphin Mini tem desconto de R$ 9 mil nas vendas diretas em novembro - Terra",
+    "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQU3JGdjBjYW1aRmV3Y1B4dFY1WkVQanJZT3NOaFktZEhVS1dHYlpyYzh2bTB0bW9nbmd4TVFybDU4WHRTbzJXUE84ODRPTV9FS3Bab3JXVUZXMTFmd0hpUktXOXpUb2VQRW5SRUk3eHNreGtzUDNhTmhpeVNXZWZ3bjliQ2U5QWFpTVBkR0t0ME1ld0RxSE5LR0NQQVlKWnY2UFM0cG1kQVdwZUxaMUVnd2pGeExXQnpKU1RET2NSTnBhOVZrV2Z6TTRpZEVrQjBJM2hySHBSVlJqUjgyYXNuVnd4dzZNZGdU?oc=5",
+    "fonte": "Google News",
+    "montadora": "Geral",
+    "temas": [
+      "Vendas"
+    ],
+    "destaque": "vendas",
+    "data_coleta": "2026-11-29T08:00:00+00:00"
+  },
+  {
     "id": "2e1bacee11bca6622eb6c9d1df73fb28",
     "titulo": "Carros mais vendidos no Brasil em dezembro — dia 23 - CAR.BLOG.BR",
     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQZ25RUkd2aWRtNi1fMjFRMVVvYjJQWkdMMVNLS2pjR2l6bzlLR09ibnBjaEs2cjRGS29wVDYzVkZha3VKSkRZQnBtaGpzSXpSYzZlaU5lOEZhLThPYkhfR255dzd2SVBCTEg5clhNaDQ2WnJ0eGVmWUpqQklJZ002bHFFSFEwbWM?oc=5",

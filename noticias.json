@@ -1,5 +1,59 @@
 [
   {
+    "id": "9c6dc323f64112190d6ec28eea69c8e9",
+    "titulo": "3.Scania antecipa caminhões elétricos na China e prevê que eles serão metade do mercado em 2027",
+    "link": "https://www.estadao.com.br/jornal-do-carro/estradao/scania-antecipa-caminhoes-eletricos-na-china-e-preve-que-eles-serao-metade-do-mercado-em-2027/",
+    "fonte": "Estradão",
+    "montadora": "Scania",
+    "temas": [
+      "Elétricos",
+      "Tecnologia"
+    ],
+    "destaque": "eletrico",
+    "data_coleta": "2026-12-28T08:47:58.463347"
+  },
+  {
+    "id": "b8c41f2f9e000afec4519a40e44e0bce",
+    "titulo": "Carros mais vendidos em dezembro: um novo líder - dia 25 - CAR.BLOG.BR",
+    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNWXd2LURpRkM3UUhZaHhfaE83RjFIYi1HNnI0SnM5WHR5ZVlKNjJMS2dDc2lIUUxmelA5MWhpRV9wak53cm96dmVOUGNlTExlV3FWZkFra2tNb05vMUh0WmN3M2gxRHhnV1lNSlh2VzJWdkVUUDk2NnNKUm0ybzBZY0FmMy1JTDg?oc=5",
+    "fonte": "Google News",
+    "montadora": "Geral",
+    "temas": [
+      "Vendas",
+      "Lançamentos",
+      "Tecnologia"
+    ],
+    "destaque": "vendas",
+    "data_coleta": "2026-12-25T10:30:00+00:00"
+  },
+  {
+    "id": "650803fcd42aa5c083b08e93237d1dd7",
+    "titulo": "Um caminhão elétrico promete baterias de um milhão de quilômetros. É chinês e já percorreu 70.000 quilômetros pela Europa - Terra",
+    "link": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxNQU9USmxEZzFDVGx0NFJDT2tNNE9MOHR2aFlJSFVIaVNGMnlvdDlvV0JwbnpQbmFlT0FXc0ZIS244QUlwejRMMzFEMlg5VmczUnFlcWNDUHVoTVhyZTZlVVh1MGQ4QTYtMFExUFIwQkp5TFVQTG5fbGtGWlZMb184WVdaX3ZwbFVwUWs0MzRvZXRHU0pSaGduVUltcGlxZVZXeTVHNkFFRUhkNFBNeTA3V3RvU0NlNzJZbGs0OHdZektXcHdFaV9ZNDhjRHNQX1l1U1ZPXzY3UmF5bWQ4RTVwYkI2RWhfZ2Fwb2V2T3JCd2djUmFMa19qUTc0N250RFYwcm5ZM3ZsSkZrOTNWT2dqQXNfeGhLbG1aTE51Q3l5QVhYQ0dBdDRiZg?oc=5",
+    "fonte": "Google News",
+    "montadora": "Geral",
+    "temas": [
+      "Vendas",
+      "Elétricos",
+      "Tecnologia"
+    ],
+    "destaque": "ambos",
+    "data_coleta": "2026-12-25T11:05:00+00:00"
+  },
+  {
+    "id": "fbaa60b2198fe2fe0653fc594095a0ed",
+    "titulo": "Com elétrico e SUVs no topo; veja a lista dos veículos zero mais vendidos no RS em 2026 - GZH",
+    "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNTERUUFowQkc5U1lTb2ZvRlIzaXd5WVBCOThQX1NiMnZITnRYV2FET1ByRGhHaS1ENDk5d0dWLUN4TGd5TjI4S24xX3dQZFdjMDhaNmRQSVpXNkFma1R6M2dNQmhTOUhXdVc3NGZldlhPdktTSDlpb0V2OFdkUkZRNjBhTzRPZFlRRjdGVW9zTnYtRkZsaEdkbl82Q2p2aGM1WE93UXFzR0RrallBYVBucmZUWFZhSHE5ZTJ0dVB4RXNpMm9ZY0NuSFZUZGdPcmdBYjhlVzBJZllfckxKUUVaZXh0S1FLYWpBN212X0RPMzRtckc2TkszLWQyY3FMVENYR2Rfbg?oc=5",
+    "fonte": "Google News",
+    "montadora": "Geral",
+    "temas": [
+      "Vendas",
+      "Elétricos"
+    ],
+    "destaque": "ambos",
+    "data_coleta": "2026-12-07T08:00:00+00:00"
+  },
+  {
     "id": "83b7b8739a46fb536c5bbc22c442afc8",
     "titulo": "Brasil supera 3 milhões de veículos vendidos, mas como isso aconteceu? - CNN Brasil",
     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQdkJ6bHBIWkp5ZnVXYlZUSGVVRTNrVnI1MTdNMXZoRHp0N2w2NjhsY3BVY201eVJUVGkwdVVlcm1OMThjN1hFZU92TnU4S2FqMlc0Sm5kY2JZa0xWQnlIZHZvRmY1aFJxNGgxeWRCV05wS28xaFJDTWdYa3FMWGh2UV9iN0tBS3lzS2FvTnAzcGtSaDlmR2hZTHUxbXBYTmtJb052djBBSkQzSjl4RnkxYm5vbmE4Ql82ei00ZTZlNA?oc=5",

@@ -1,5 +1,31 @@
 [
   {
+    "id": "49f2b1677c6cd79432081dfa8c1d54f5",
+    "titulo": "Em expansão, Eletra encerra 2026 com 1,87 mil ônibus comercializados - Folha do ABC",
+    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNMWhoaDdWd25mNE1aTkhGbVNJemlQSVdPS0VYVFUwVTRFOWxFQTJfYnBXWjVqSFZJRXp0T3ExaHpoSjQwc2t0V21Ybk9ydkxKZ2R4cDFZZTl6QzM4WGZVWVZ3R2hQcmhZSkE2bE1Qc3lZSjV2QlpFUVVEZTlBMUNIYXBYV2RXME4zZ2xOWVc5T2dRQ0NORS1NZg?oc=5",
+    "fonte": "Google News",
+    "montadora": "Eletra",
+    "temas": [
+      "Vendas",
+      "Tecnologia"
+    ],
+    "destaque": "vendas",
+    "data_coleta": "2026-12-31T14:33:20+00:00"
+  },
+  {
+    "id": "6531f8e94575d2d97c0852f29dd994b4",
+    "titulo": "Scania Série 3: a história da linha que fez do T 113 o caminhão mais vendido da marca no Brasil - Blog do Caminhoneiro",
+    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQazl0R0Z6bDVYVFU3SndRNTQ0MFZ4MEpHZmJxV3F5VDlXSHJ0MzJ1YmFUaEJtdnplVDJKckNSWWM0ZFR4U0pLQzRwU0F3OG5hekRMd3hUM2ZDSEVLQnJ4QVE0YWc5anVJZS1oaW9ES0ptTnNvTnBaRUljQ0lWWUwzMkhBOEI5RlBOdWM0ek9BeEs5X0tmSS11RE1DNUNXUGFVTVBBWGxPOGc4Q3hiRUNhZGtMZXVnWldwR3M4YXdPdVpMOUFrY1ZsOTNDZzFlLVE?oc=5",
+    "fonte": "Google News",
+    "montadora": "Scania",
+    "temas": [
+      "Vendas",
+      "Tecnologia"
+    ],
+    "destaque": "vendas",
+    "data_coleta": "2026-12-31T12:45:07+00:00"
+  },
+  {
     "id": "7024efdbcad1b98b5a9bb50fb1a2ed3c",
     "titulo": "Caminhão elétrico da BYD recarrega de 10% a 70% em oito minutos com tecnologia já mostrada no Brasil",
     "link": "https://www.estadao.com.br/jornal-do-carro/estradao/caminhao-eletrico-da-byd-recarrega-de-10-a-70-em-oito-minutos-com-tecnologia-ja-mostrada-no-brasil/",

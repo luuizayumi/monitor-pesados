@@ -1,5 +1,41 @@
 [
   {
+    "id": "7daa22416bf095470a4c4e0048826f77",
+    "titulo": "Caminhão de 520 toneladas roda ligado a trilho elétrico, como um trem, em teste da Vale no ParáSistema desenvolvido pela Caterpillar usa trilhos eletrificados para alimentar veículos com capacidade para cerca de 290 toneladas de carga",
+    "link": "https://www.estadao.com.br/jornal-do-carro/estradao/caminhao-de-520-toneladas-roda-ligado-a-trilho-eletrico-como-um-trem-em-teste-da-vale-no-para/",
+    "fonte": "Estradão",
+    "montadora": "Geral",
+    "temas": [
+      "Elétricos"
+    ],
+    "destaque": "eletrico",
+    "data_coleta": "2027-01-02T15:41:02.462975"
+  },
+  {
+    "id": "8ed1f3264f366dce4fc4b9a4985f1e59",
+    "titulo": "3.Caminhão de 520 toneladas roda ligado a trilho elétrico, como um trem, em teste da Vale no Pará",
+    "link": "https://www.estadao.com.br/jornal-do-carro/estradao/caminhao-de-520-toneladas-roda-ligado-a-trilho-eletrico-como-um-trem-em-teste-da-vale-no-para/",
+    "fonte": "Estradão",
+    "montadora": "Geral",
+    "temas": [
+      "Elétricos"
+    ],
+    "destaque": "eletrico",
+    "data_coleta": "2027-01-02T15:41:02.462987"
+  },
+  {
+    "id": "5805a76ec1b11d3d512b626062a48039",
+    "titulo": "Paralisação dos ônibus em BH ameaça vendas de Natal estimadas em R$ 2,59 bilhões, diz CDL - Diário do Comércio",
+    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOejlhNEpPeEVMQnZJQ1VEckl6V0JxNm1mNVVmaUJQMklDTGI5RHdSc3Y0RW41TEotWDRnZi1HU0toSXdSSE4xMEU0UkZBRVlRZ3FETEtZc0dWYjRaZzZ6S0oxbUE1ZDNLVHlDRTRSOE9VbE1wbllNMXpqdzMzSmw2VTA3WDFIMU0?oc=5",
+    "fonte": "Google News",
+    "montadora": "Geral",
+    "temas": [
+      "Vendas"
+    ],
+    "destaque": "vendas",
+    "data_coleta": "2026-12-18T08:00:00+00:00"
+  },
+  {
     "id": "43ecd41b4d9d3cacaabd58a4ec9a4749",
     "titulo": "5.Caminhão elétrico da BYD recarrega de 10% a 70% em oito minutos com tecnologia já mostrada no Brasil",
     "link": "https://www.estadao.com.br/jornal-do-carro/estradao/caminhao-eletrico-da-byd-recarrega-de-10-a-70-em-oito-minutos-com-tecnologia-ja-mostrada-no-brasil/",

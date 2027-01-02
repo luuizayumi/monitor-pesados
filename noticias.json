@@ -1,5 +1,44 @@
 [
   {
+    "id": "43ecd41b4d9d3cacaabd58a4ec9a4749",
+    "titulo": "5.Caminhão elétrico da BYD recarrega de 10% a 70% em oito minutos com tecnologia já mostrada no Brasil",
+    "link": "https://www.estadao.com.br/jornal-do-carro/estradao/caminhao-eletrico-da-byd-recarrega-de-10-a-70-em-oito-minutos-com-tecnologia-ja-mostrada-no-brasil/",
+    "fonte": "Estradão",
+    "montadora": "Geral",
+    "temas": [
+      "Elétricos",
+      "Tecnologia"
+    ],
+    "destaque": "eletrico",
+    "data_coleta": "2027-01-02T08:20:02.768749"
+  },
+  {
+    "id": "5b248223316fc3f6fe83b61c5ea1fb0e",
+    "titulo": "50 carros mais vendidos em dezembro de 2026 – até o dia 29 - Webmotors",
+    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPWUkxYVc5bTBvWXFlbGdTcHhuWlF0R2F1UjVyeFJpSGdMaUp4RDlfamdFMUVyZnltWlplRXhnQnpmS1RNeW93bGJObmJYbUN5bDBDTTN4Q3ZhNFdjLVJwX1h0RGVuS3dfY0ZTTFRTQ1duS2ltOVBnc0ZYWV9LcUtiQzM1Yi1oY0g2bjc0MTRR?oc=5",
+    "fonte": "Google News",
+    "montadora": "Geral",
+    "temas": [
+      "Vendas",
+      "Tecnologia"
+    ],
+    "destaque": "vendas",
+    "data_coleta": "2026-12-30T14:04:28+00:00"
+  },
+  {
+    "id": "37d0bc5830795f721a05a1e6fd085308",
+    "titulo": "Sem ônibus, comerciantes temem queda nas vendas de Natal em SC - ND Mais",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQS3kycVJheGF6VnhfLTUyNWFYTkZXYUg2a2JMY0RVakxnY1V4Vm4ydDdRQ3o1aktvV1VhUUNoWjNvUTFOYXJ1WldvdUUwQmRjNVZ2Znl1STJ5aFlXOUZhcGV2cEhXU1VGOTFjTl9IMHFKMlFpNl9pTUE4a05jamh2blFXRDc2R29obzdiMzdTRWIyaVVw?oc=5",
+    "fonte": "Google News",
+    "montadora": "Geral",
+    "temas": [
+      "Vendas",
+      "Tecnologia"
+    ],
+    "destaque": "vendas",
+    "data_coleta": "2026-12-22T08:00:00+00:00"
+  },
+  {
     "id": "8ea7625e95a8b14fbea91c08446d549f",
     "titulo": "5.BYD leva caminhão elétrico ao transporte pesado e amplia opções para frotas",
     "link": "https://www.estadao.com.br/jornal-do-carro/studio/byd-leva-caminhao-eletrico-ao-transporte-pesado-e-amplia-opcoes-para-frotas/",
